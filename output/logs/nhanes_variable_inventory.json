@@ -1,0 +1,1149 @@
+[
+  {
+    "cycle": "2005-2006",
+    "component": "demo",
+    "present": true,
+    "rows": 10348,
+    "columns_retained": [
+      "SEQN",
+      "RIDSTATR",
+      "RIDAGEYR",
+      "RIAGENDR",
+      "RIDRETH1",
+      "DMDEDUC2",
+      "DMDMARTL",
+      "INDFMPIR",
+      "RIDEXPRG",
+      "WTINT2YR",
+      "WTMEC2YR",
+      "SDMVPSU",
+      "SDMVSTRA"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2005-2006",
+    "component": "glu",
+    "present": true,
+    "rows": 3352,
+    "columns_retained": [
+      "SEQN",
+      "LBXGLU",
+      "WTSAF2YR"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2005-2006",
+    "component": "trigly",
+    "present": true,
+    "rows": 3352,
+    "columns_retained": [
+      "SEQN",
+      "LBXTR",
+      "LBDLDL",
+      "WTSAF2YR"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2005-2006",
+    "component": "fastqx",
+    "present": true,
+    "rows": 9440,
+    "columns_retained": [
+      "SEQN",
+      "PHAFSTHR",
+      "PHAFSTMN",
+      "PHDSESN"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2005-2006",
+    "component": "ghb",
+    "present": true,
+    "rows": 6980,
+    "columns_retained": [
+      "SEQN",
+      "LBXGH"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2005-2006",
+    "component": "hdl",
+    "present": true,
+    "rows": 8086,
+    "columns_retained": [
+      "SEQN",
+      "LBDHDD"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2005-2006",
+    "component": "biopro",
+    "present": true,
+    "rows": 6980,
+    "columns_retained": [
+      "SEQN",
+      "LBXSCR",
+      "LBXSUA",
+      "LBXSBU"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2005-2006",
+    "component": "cbc",
+    "present": true,
+    "rows": 9440,
+    "columns_retained": [
+      "SEQN",
+      "LBXWBCSI",
+      "LBXPLTSI",
+      "LBXHGB"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2005-2006",
+    "component": "crp",
+    "present": true,
+    "rows": 9440,
+    "columns_retained": [
+      "SEQN",
+      "LBXCRP"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2005-2006",
+    "component": "hscrp",
+    "present": false
+  },
+  {
+    "cycle": "2005-2006",
+    "component": "mcq",
+    "present": true,
+    "rows": 9822,
+    "columns_retained": [
+      "SEQN",
+      "MCQ160B",
+      "MCQ160C",
+      "MCQ160D",
+      "MCQ160E",
+      "MCQ160F",
+      "MCQ220",
+      "MCQ160L"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2005-2006",
+    "component": "diq",
+    "present": true,
+    "rows": 9822,
+    "columns_retained": [
+      "SEQN",
+      "DIQ010",
+      "DIQ050"
+    ],
+    "variables_unavailable": [
+      "DIQ070"
+    ]
+  },
+  {
+    "cycle": "2005-2006",
+    "component": "bpq",
+    "present": true,
+    "rows": 6139,
+    "columns_retained": [
+      "SEQN",
+      "BPQ020",
+      "BPQ040A"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2005-2006",
+    "component": "smq",
+    "present": true,
+    "rows": 7186,
+    "columns_retained": [
+      "SEQN",
+      "SMQ020",
+      "SMQ040"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2005-2006",
+    "component": "alq",
+    "present": true,
+    "rows": 4773,
+    "columns_retained": [
+      "SEQN",
+      "ALQ101",
+      "ALQ120Q",
+      "ALQ120U",
+      "ALQ130"
+    ],
+    "variables_unavailable": [
+      "ALQ111",
+      "ALQ121",
+      "ALQ142",
+      "ALQ151",
+      "ALQ170"
+    ]
+  },
+  {
+    "cycle": "2005-2006",
+    "component": "bmx",
+    "present": true,
+    "rows": 9950,
+    "columns_retained": [
+      "SEQN",
+      "BMXBMI",
+      "BMXWAIST"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2005-2006",
+    "component": "bpx",
+    "present": true,
+    "rows": 9950,
+    "columns_retained": [
+      "SEQN",
+      "BPXPLS",
+      "BPXSY1",
+      "BPXSY2",
+      "BPXSY3",
+      "BPXSY4",
+      "BPXDI1",
+      "BPXDI2",
+      "BPXDI3",
+      "BPXDI4"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2007-2008",
+    "component": "demo",
+    "present": true,
+    "rows": 10149,
+    "columns_retained": [
+      "SEQN",
+      "RIDSTATR",
+      "RIDAGEYR",
+      "RIAGENDR",
+      "RIDRETH1",
+      "DMDEDUC2",
+      "DMDMARTL",
+      "INDFMPIR",
+      "RIDEXPRG",
+      "WTINT2YR",
+      "WTMEC2YR",
+      "SDMVPSU",
+      "SDMVSTRA"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2007-2008",
+    "component": "glu",
+    "present": true,
+    "rows": 3315,
+    "columns_retained": [
+      "SEQN",
+      "LBXGLU",
+      "WTSAF2YR"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2007-2008",
+    "component": "trigly",
+    "present": true,
+    "rows": 3315,
+    "columns_retained": [
+      "SEQN",
+      "LBXTR",
+      "LBDLDL",
+      "WTSAF2YR"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2007-2008",
+    "component": "fastqx",
+    "present": true,
+    "rows": 9307,
+    "columns_retained": [
+      "SEQN",
+      "PHAFSTHR",
+      "PHAFSTMN",
+      "PHDSESN"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2007-2008",
+    "component": "ghb",
+    "present": true,
+    "rows": 6917,
+    "columns_retained": [
+      "SEQN",
+      "LBXGH"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2007-2008",
+    "component": "hdl",
+    "present": true,
+    "rows": 8132,
+    "columns_retained": [
+      "SEQN",
+      "LBDHDD"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2007-2008",
+    "component": "biopro",
+    "present": true,
+    "rows": 6917,
+    "columns_retained": [
+      "SEQN",
+      "LBXSCR",
+      "LBXSUA",
+      "LBXSBU"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2007-2008",
+    "component": "cbc",
+    "present": true,
+    "rows": 9307,
+    "columns_retained": [
+      "SEQN",
+      "LBXWBCSI",
+      "LBXPLTSI",
+      "LBXHGB"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2007-2008",
+    "component": "crp",
+    "present": true,
+    "rows": 8712,
+    "columns_retained": [
+      "SEQN",
+      "LBXCRP"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2007-2008",
+    "component": "hscrp",
+    "present": false
+  },
+  {
+    "cycle": "2007-2008",
+    "component": "mcq",
+    "present": true,
+    "rows": 9666,
+    "columns_retained": [
+      "SEQN",
+      "MCQ160B",
+      "MCQ160C",
+      "MCQ160D",
+      "MCQ160E",
+      "MCQ160F",
+      "MCQ220",
+      "MCQ160L"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2007-2008",
+    "component": "diq",
+    "present": true,
+    "rows": 9666,
+    "columns_retained": [
+      "SEQN",
+      "DIQ010",
+      "DIQ050"
+    ],
+    "variables_unavailable": [
+      "DIQ070"
+    ]
+  },
+  {
+    "cycle": "2007-2008",
+    "component": "bpq",
+    "present": true,
+    "rows": 6546,
+    "columns_retained": [
+      "SEQN",
+      "BPQ020",
+      "BPQ040A"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2007-2008",
+    "component": "smq",
+    "present": true,
+    "rows": 7145,
+    "columns_retained": [
+      "SEQN",
+      "SMQ020",
+      "SMQ040"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2007-2008",
+    "component": "alq",
+    "present": true,
+    "rows": 5707,
+    "columns_retained": [
+      "SEQN",
+      "ALQ101",
+      "ALQ120Q",
+      "ALQ120U",
+      "ALQ130"
+    ],
+    "variables_unavailable": [
+      "ALQ111",
+      "ALQ121",
+      "ALQ142",
+      "ALQ151",
+      "ALQ170"
+    ]
+  },
+  {
+    "cycle": "2007-2008",
+    "component": "bmx",
+    "present": true,
+    "rows": 9762,
+    "columns_retained": [
+      "SEQN",
+      "BMXBMI",
+      "BMXWAIST"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2007-2008",
+    "component": "bpx",
+    "present": true,
+    "rows": 9762,
+    "columns_retained": [
+      "SEQN",
+      "BPXPLS",
+      "BPXSY1",
+      "BPXSY2",
+      "BPXSY3",
+      "BPXSY4",
+      "BPXDI1",
+      "BPXDI2",
+      "BPXDI3",
+      "BPXDI4"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2009-2010",
+    "component": "demo",
+    "present": true,
+    "rows": 10537,
+    "columns_retained": [
+      "SEQN",
+      "RIDSTATR",
+      "RIDAGEYR",
+      "RIAGENDR",
+      "RIDRETH1",
+      "DMDEDUC2",
+      "DMDMARTL",
+      "INDFMPIR",
+      "RIDEXPRG",
+      "WTINT2YR",
+      "WTMEC2YR",
+      "SDMVPSU",
+      "SDMVSTRA"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2009-2010",
+    "component": "glu",
+    "present": true,
+    "rows": 3581,
+    "columns_retained": [
+      "SEQN",
+      "LBXGLU",
+      "WTSAF2YR"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2009-2010",
+    "component": "trigly",
+    "present": true,
+    "rows": 3581,
+    "columns_retained": [
+      "SEQN",
+      "LBXTR",
+      "LBDLDL",
+      "WTSAF2YR"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2009-2010",
+    "component": "fastqx",
+    "present": true,
+    "rows": 9835,
+    "columns_retained": [
+      "SEQN",
+      "PHAFSTHR",
+      "PHAFSTMN",
+      "PHDSESN"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2009-2010",
+    "component": "ghb",
+    "present": true,
+    "rows": 7369,
+    "columns_retained": [
+      "SEQN",
+      "LBXGH"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2009-2010",
+    "component": "hdl",
+    "present": true,
+    "rows": 8591,
+    "columns_retained": [
+      "SEQN",
+      "LBDHDD"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2009-2010",
+    "component": "biopro",
+    "present": true,
+    "rows": 7369,
+    "columns_retained": [
+      "SEQN",
+      "LBXSCR",
+      "LBXSUA",
+      "LBXSBU"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2009-2010",
+    "component": "cbc",
+    "present": true,
+    "rows": 9835,
+    "columns_retained": [
+      "SEQN",
+      "LBXWBCSI",
+      "LBXPLTSI",
+      "LBXHGB"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2009-2010",
+    "component": "crp",
+    "present": true,
+    "rows": 9211,
+    "columns_retained": [
+      "SEQN",
+      "LBXCRP"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2009-2010",
+    "component": "hscrp",
+    "present": false
+  },
+  {
+    "cycle": "2009-2010",
+    "component": "mcq",
+    "present": true,
+    "rows": 10109,
+    "columns_retained": [
+      "SEQN",
+      "MCQ160B",
+      "MCQ160C",
+      "MCQ160D",
+      "MCQ160E",
+      "MCQ160F",
+      "MCQ220",
+      "MCQ160L"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2009-2010",
+    "component": "diq",
+    "present": true,
+    "rows": 10109,
+    "columns_retained": [
+      "SEQN",
+      "DIQ010",
+      "DIQ050",
+      "DIQ070"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2009-2010",
+    "component": "bpq",
+    "present": true,
+    "rows": 6889,
+    "columns_retained": [
+      "SEQN",
+      "BPQ020",
+      "BPQ040A"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2009-2010",
+    "component": "smq",
+    "present": true,
+    "rows": 7528,
+    "columns_retained": [
+      "SEQN",
+      "SMQ020",
+      "SMQ040"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2009-2010",
+    "component": "alq",
+    "present": true,
+    "rows": 6059,
+    "columns_retained": [
+      "SEQN",
+      "ALQ101",
+      "ALQ120Q",
+      "ALQ120U",
+      "ALQ130"
+    ],
+    "variables_unavailable": [
+      "ALQ111",
+      "ALQ121",
+      "ALQ142",
+      "ALQ151",
+      "ALQ170"
+    ]
+  },
+  {
+    "cycle": "2009-2010",
+    "component": "bmx",
+    "present": true,
+    "rows": 10253,
+    "columns_retained": [
+      "SEQN",
+      "BMXBMI",
+      "BMXWAIST"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2009-2010",
+    "component": "bpx",
+    "present": true,
+    "rows": 10253,
+    "columns_retained": [
+      "SEQN",
+      "BPXPLS",
+      "BPXSY1",
+      "BPXSY2",
+      "BPXSY3",
+      "BPXSY4",
+      "BPXDI1",
+      "BPXDI2",
+      "BPXDI3",
+      "BPXDI4"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2015-2016",
+    "component": "demo",
+    "present": true,
+    "rows": 9971,
+    "columns_retained": [
+      "SEQN",
+      "RIDSTATR",
+      "RIDAGEYR",
+      "RIAGENDR",
+      "RIDRETH1",
+      "DMDEDUC2",
+      "DMDMARTL",
+      "INDFMPIR",
+      "RIDEXPRG",
+      "WTINT2YR",
+      "WTMEC2YR",
+      "SDMVPSU",
+      "SDMVSTRA"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2015-2016",
+    "component": "glu",
+    "present": true,
+    "rows": 3191,
+    "columns_retained": [
+      "SEQN",
+      "LBXGLU",
+      "WTSAF2YR"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2015-2016",
+    "component": "trigly",
+    "present": true,
+    "rows": 3191,
+    "columns_retained": [
+      "SEQN",
+      "LBXTR",
+      "LBDLDL",
+      "WTSAF2YR"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2015-2016",
+    "component": "fastqx",
+    "present": true,
+    "rows": 9165,
+    "columns_retained": [
+      "SEQN",
+      "PHAFSTHR",
+      "PHAFSTMN",
+      "PHDSESN"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2015-2016",
+    "component": "ghb",
+    "present": true,
+    "rows": 6744,
+    "columns_retained": [
+      "SEQN",
+      "LBXGH"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2015-2016",
+    "component": "hdl",
+    "present": true,
+    "rows": 8021,
+    "columns_retained": [
+      "SEQN",
+      "LBDHDD"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2015-2016",
+    "component": "biopro",
+    "present": true,
+    "rows": 6744,
+    "columns_retained": [
+      "SEQN",
+      "LBXSCR",
+      "LBXSUA",
+      "LBXSBU"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2015-2016",
+    "component": "cbc",
+    "present": true,
+    "rows": 9165,
+    "columns_retained": [
+      "SEQN",
+      "LBXWBCSI",
+      "LBXPLTSI",
+      "LBXHGB"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2015-2016",
+    "component": "crp",
+    "present": false
+  },
+  {
+    "cycle": "2015-2016",
+    "component": "hscrp",
+    "present": true,
+    "rows": 9165,
+    "columns_retained": [
+      "SEQN",
+      "LBXHSCRP"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2015-2016",
+    "component": "mcq",
+    "present": true,
+    "rows": 9575,
+    "columns_retained": [
+      "SEQN",
+      "MCQ160B",
+      "MCQ160C",
+      "MCQ160D",
+      "MCQ160E",
+      "MCQ160F",
+      "MCQ220",
+      "MCQ160L"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2015-2016",
+    "component": "diq",
+    "present": true,
+    "rows": 9575,
+    "columns_retained": [
+      "SEQN",
+      "DIQ010",
+      "DIQ050",
+      "DIQ070"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2015-2016",
+    "component": "bpq",
+    "present": true,
+    "rows": 6327,
+    "columns_retained": [
+      "SEQN",
+      "BPQ020",
+      "BPQ040A"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2015-2016",
+    "component": "smq",
+    "present": true,
+    "rows": 7001,
+    "columns_retained": [
+      "SEQN",
+      "SMQ020",
+      "SMQ040"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2015-2016",
+    "component": "alq",
+    "present": true,
+    "rows": 5735,
+    "columns_retained": [
+      "SEQN",
+      "ALQ101",
+      "ALQ120Q",
+      "ALQ120U",
+      "ALQ130",
+      "ALQ151"
+    ],
+    "variables_unavailable": [
+      "ALQ111",
+      "ALQ121",
+      "ALQ142",
+      "ALQ170"
+    ]
+  },
+  {
+    "cycle": "2015-2016",
+    "component": "bmx",
+    "present": true,
+    "rows": 9544,
+    "columns_retained": [
+      "SEQN",
+      "BMXBMI",
+      "BMXWAIST"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2015-2016",
+    "component": "bpx",
+    "present": true,
+    "rows": 9544,
+    "columns_retained": [
+      "SEQN",
+      "BPXPLS",
+      "BPXSY1",
+      "BPXSY2",
+      "BPXSY3",
+      "BPXSY4",
+      "BPXDI1",
+      "BPXDI2",
+      "BPXDI3",
+      "BPXDI4"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2017-2018",
+    "component": "demo",
+    "present": true,
+    "rows": 9254,
+    "columns_retained": [
+      "SEQN",
+      "RIDSTATR",
+      "RIDAGEYR",
+      "RIAGENDR",
+      "RIDRETH1",
+      "DMDEDUC2",
+      "DMDMARTL",
+      "INDFMPIR",
+      "RIDEXPRG",
+      "WTINT2YR",
+      "WTMEC2YR",
+      "SDMVPSU",
+      "SDMVSTRA"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2017-2018",
+    "component": "glu",
+    "present": true,
+    "rows": 3036,
+    "columns_retained": [
+      "SEQN",
+      "LBXGLU",
+      "WTSAF2YR"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2017-2018",
+    "component": "trigly",
+    "present": true,
+    "rows": 3036,
+    "columns_retained": [
+      "SEQN",
+      "LBXTR",
+      "LBDLDL",
+      "WTSAF2YR"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2017-2018",
+    "component": "fastqx",
+    "present": true,
+    "rows": 8366,
+    "columns_retained": [
+      "SEQN",
+      "PHAFSTHR",
+      "PHAFSTMN",
+      "PHDSESN"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2017-2018",
+    "component": "ghb",
+    "present": true,
+    "rows": 6401,
+    "columns_retained": [
+      "SEQN",
+      "LBXGH"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2017-2018",
+    "component": "hdl",
+    "present": true,
+    "rows": 7435,
+    "columns_retained": [
+      "SEQN",
+      "LBDHDD"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2017-2018",
+    "component": "biopro",
+    "present": true,
+    "rows": 6401,
+    "columns_retained": [
+      "SEQN",
+      "LBXSCR",
+      "LBXSUA",
+      "LBXSBU"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2017-2018",
+    "component": "cbc",
+    "present": true,
+    "rows": 8366,
+    "columns_retained": [
+      "SEQN",
+      "LBXWBCSI",
+      "LBXPLTSI",
+      "LBXHGB"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2017-2018",
+    "component": "crp",
+    "present": false
+  },
+  {
+    "cycle": "2017-2018",
+    "component": "hscrp",
+    "present": true,
+    "rows": 8366,
+    "columns_retained": [
+      "SEQN",
+      "LBXHSCRP"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2017-2018",
+    "component": "mcq",
+    "present": true,
+    "rows": 8897,
+    "columns_retained": [
+      "SEQN",
+      "MCQ160B",
+      "MCQ160C",
+      "MCQ160D",
+      "MCQ160E",
+      "MCQ160F",
+      "MCQ220",
+      "MCQ160L"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2017-2018",
+    "component": "diq",
+    "present": true,
+    "rows": 8897,
+    "columns_retained": [
+      "SEQN",
+      "DIQ010",
+      "DIQ050",
+      "DIQ070"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2017-2018",
+    "component": "bpq",
+    "present": true,
+    "rows": 6161,
+    "columns_retained": [
+      "SEQN",
+      "BPQ020",
+      "BPQ040A"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2017-2018",
+    "component": "smq",
+    "present": true,
+    "rows": 6724,
+    "columns_retained": [
+      "SEQN",
+      "SMQ020",
+      "SMQ040"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2017-2018",
+    "component": "alq",
+    "present": true,
+    "rows": 5533,
+    "columns_retained": [
+      "SEQN",
+      "ALQ111",
+      "ALQ121",
+      "ALQ130",
+      "ALQ142",
+      "ALQ151",
+      "ALQ170"
+    ],
+    "variables_unavailable": [
+      "ALQ101",
+      "ALQ120Q",
+      "ALQ120U"
+    ]
+  },
+  {
+    "cycle": "2017-2018",
+    "component": "bmx",
+    "present": true,
+    "rows": 8704,
+    "columns_retained": [
+      "SEQN",
+      "BMXBMI",
+      "BMXWAIST"
+    ],
+    "variables_unavailable": []
+  },
+  {
+    "cycle": "2017-2018",
+    "component": "bpx",
+    "present": true,
+    "rows": 8704,
+    "columns_retained": [
+      "SEQN",
+      "BPXPLS",
+      "BPXSY1",
+      "BPXSY2",
+      "BPXSY3",
+      "BPXSY4",
+      "BPXDI1",
+      "BPXDI2",
+      "BPXDI3",
+      "BPXDI4"
+    ],
+    "variables_unavailable": []
+  }
+]

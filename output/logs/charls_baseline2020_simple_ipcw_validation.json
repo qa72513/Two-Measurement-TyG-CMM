@@ -1,0 +1,19 @@
+{
+  "source": "charls_baseline2020_simple_oof.npz",
+  "source_repeats": 20,
+  "n": 5379,
+  "events_binary": 934,
+  "cmm_events_survival": 934,
+  "competing_deaths": 0,
+  "horizons_years": [
+    8.0,
+    9.0
+  ],
+  "bootstrap": 1000,
+  "communities": 400,
+  "estimand": "Cumulative/dynamic IPCW AUC and Brier for CMM using midpoint interval-approximated times",
+  "control_rule": "Known CMM-free at horizon included; competing death or censoring before horizon receives zero weight; horizon-time non-events included",
+  "censoring": "Left-continuous Kaplan-Meier censoring distribution; re-estimated in each bootstrap replicate",
+  "distinction": "These are time-dependent metrics, unlike the ordinary binary ROC AUC and Brier reported separately",
+  "runtime_seconds": 149.51242589950562
+}

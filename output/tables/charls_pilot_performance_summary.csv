@@ -1,0 +1,22 @@
+﻿model,metric,repeat_mean,repeat_sd,repeat_min,repeat_q02_5,repeat_q97_5,repeat_max,repeats,interval_note
+core_fpg,auc,0.6528483907952796,,0.6528483907952796,0.6528483907952796,0.6528483907952796,0.6528483907952796,1,Distribution across repeated CV; not a 95% confidence interval
+core_fpg,brier,0.08706660430302508,,0.08706660430302508,0.08706660430302508,0.08706660430302508,0.08706660430302508,1,Distribution across repeated CV; not a 95% confidence interval
+core_fpg,calibration_intercept,-0.6158639736153971,,-0.6158639736153971,-0.6158639736153971,-0.6158639736153971,-0.6158639736153971,1,Distribution across repeated CV; not a 95% confidence interval
+core_fpg,calibration_intercept_offset,-0.012609498529931323,,-0.012609498529931323,-0.012609498529931323,-0.012609498529931323,-0.012609498529931323,1,Distribution across repeated CV; not a 95% confidence interval
+core_fpg,calibration_slope,0.7123201393565558,,0.7123201393565558,0.7123201393565558,0.7123201393565558,0.7123201393565558,1,Distribution across repeated CV; not a 95% confidence interval
+core_fpg,oe,0.9893226017488543,,0.9893226017488543,0.9893226017488543,0.9893226017488543,0.9893226017488543,1,Distribution across repeated CV; not a 95% confidence interval
+core_fpg,repeat,1.0,,1.0,1.0,1.0,1.0,1,Distribution across repeated CV; not a 95% confidence interval
+enriched_fpg,auc,0.7238062700499149,,0.7238062700499149,0.7238062700499149,0.7238062700499149,0.7238062700499149,1,Distribution across repeated CV; not a 95% confidence interval
+enriched_fpg,brier,0.08515024151582783,,0.08515024151582783,0.08515024151582783,0.08515024151582783,0.08515024151582783,1,Distribution across repeated CV; not a 95% confidence interval
+enriched_fpg,calibration_intercept,-0.6700389005497542,,-0.6700389005497542,-0.6700389005497542,-0.6700389005497542,-0.6700389005497542,1,Distribution across repeated CV; not a 95% confidence interval
+enriched_fpg,calibration_intercept_offset,-0.044549562775066984,,-0.044549562775066984,-0.044549562775066984,-0.044549562775066984,-0.044549562775066984,1,Distribution across repeated CV; not a 95% confidence interval
+enriched_fpg,calibration_slope,0.6676751558030691,,0.6676751558030691,0.6676751558030691,0.6676751558030691,0.6676751558030691,1,Distribution across repeated CV; not a 95% confidence interval
+enriched_fpg,oe,0.9668484591026896,,0.9668484591026896,0.9668484591026896,0.9668484591026896,0.9668484591026896,1,Distribution across repeated CV; not a 95% confidence interval
+enriched_fpg,repeat,1.0,,1.0,1.0,1.0,1.0,1,Distribution across repeated CV; not a 95% confidence interval
+enriched_fpg_tyg_mean,auc,0.7267922838469586,,0.7267922838469586,0.7267922838469586,0.7267922838469586,0.7267922838469586,1,Distribution across repeated CV; not a 95% confidence interval
+enriched_fpg_tyg_mean,brier,0.0852972966067959,,0.0852972966067959,0.0852972966067959,0.0852972966067959,0.0852972966067959,1,Distribution across repeated CV; not a 95% confidence interval
+enriched_fpg_tyg_mean,calibration_intercept,-0.6708169515330954,,-0.6708169515330954,-0.6708169515330954,-0.6708169515330954,-0.6708169515330954,1,Distribution across repeated CV; not a 95% confidence interval
+enriched_fpg_tyg_mean,calibration_intercept_offset,-0.04447923783944037,,-0.04447923783944037,-0.04447923783944037,-0.04447923783944037,-0.04447923783944037,1,Distribution across repeated CV; not a 95% confidence interval
+enriched_fpg_tyg_mean,calibration_slope,0.6659807423937132,,0.6659807423937132,0.6659807423937132,0.6659807423937132,0.6659807423937132,1,Distribution across repeated CV; not a 95% confidence interval
+enriched_fpg_tyg_mean,oe,0.9670018132229493,,0.9670018132229493,0.9670018132229493,0.9670018132229493,0.9670018132229493,1,Distribution across repeated CV; not a 95% confidence interval
+enriched_fpg_tyg_mean,repeat,1.0,,1.0,1.0,1.0,1.0,1,Distribution across repeated CV; not a 95% confidence interval

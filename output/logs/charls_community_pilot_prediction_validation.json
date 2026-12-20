@@ -1,0 +1,26 @@
+{
+  "analysis": "Five-year binary CMM prediction; ordinary ROC AUC, not time-dependent AUC",
+  "n": 2423,
+  "events": 237,
+  "communities": 360,
+  "repeats": 1,
+  "folds": 2,
+  "imputations_per_fold": 2,
+  "validation_scheme": "shuffled stratified community-group CV",
+  "models": [
+    "core_fpg",
+    "enriched_fpg",
+    "enriched_fpg_tyg_mean"
+  ],
+  "ridge_c": 1.0,
+  "mice_max_iter": 5,
+  "all_oof_finite": true,
+  "all_missingness_resolved": true,
+  "total_nonconverged_fits": 0,
+  "strict_outcome_definition": "Incident CMM by 2018 or 2020; non-event requires valid 2020 assessment",
+  "python": "3.12.16",
+  "numpy": "2.4.4",
+  "pandas": "3.0.2",
+  "sklearn": "1.9.0",
+  "runtime_seconds": 8.828290939331055
+}

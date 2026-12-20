@@ -1,0 +1,11 @@
+{
+  "baseline_n": 9086,
+  "imputations": 20,
+  "community_bootstrap": 100,
+  "communities": 417,
+  "all_converged": true,
+  "rows_sum_to_one": true,
+  "estimand": "G-computation state occupancy from multinomial discrete-wave transition models, averaged over 20 imputations",
+  "bootstrap_scope": "Community resampling of standardized person-level probabilities with fitted models frozen; does not include model-refitting uncertainty",
+  "distinction": "Distinct from cause-specific binary transition OR models and from observed occupancy with unknown states"
+}

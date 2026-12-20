@@ -1,0 +1,66 @@
+{
+  "analysis_n": 11181,
+  "cmm_n": 1556,
+  "unique_seqn_within_cycle": true,
+  "all_age_at_least_20": true,
+  "all_not_pregnant": true,
+  "all_fasting_at_least_8h": true,
+  "all_exposures_positive": true,
+  "all_tyg_finite": true,
+  "all_weights_positive": true,
+  "all_cmm_known": true,
+  "glu_trigly_weight_max_abs_difference": 0.0,
+  "weighted_tyg_mean": 8.593588885669247,
+  "weighted_tyg_sd": 0.6649470381814958,
+  "weighted_tyg_quartile_cutpoints": [
+    8.137035533627534,
+    8.557951183888406,
+    8.99624415943095
+  ],
+  "cycle_counts": {
+    "2005-2006": 1815,
+    "2007-2008": 2323,
+    "2009-2010": 2562,
+    "2015-2016": 2224,
+    "2017-2018": 2257
+  },
+  "cycle_cmm_counts": {
+    "2005-2006": 219,
+    "2007-2008": 323,
+    "2009-2010": 314,
+    "2015-2016": 333,
+    "2017-2018": 367
+  },
+  "stratum_ranges_by_cycle": {
+    "2005-2006": {
+      "min": 44.0,
+      "max": 58.0,
+      "nunique": 15
+    },
+    "2007-2008": {
+      "min": 59.0,
+      "max": 74.0,
+      "nunique": 16
+    },
+    "2009-2010": {
+      "min": 75.0,
+      "max": 89.0,
+      "nunique": 15
+    },
+    "2015-2016": {
+      "min": 119.0,
+      "max": 133.0,
+      "nunique": 15
+    },
+    "2017-2018": {
+      "min": 134.0,
+      "max": 148.0,
+      "nunique": 15
+    }
+  },
+  "crp_sources": {
+    "CRP_mg_dL_x10": 6699,
+    "hsCRP_mg_L": 4461,
+    "missing": 21
+  }
+}

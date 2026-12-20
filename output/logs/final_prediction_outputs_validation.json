@@ -1,0 +1,22 @@
+{
+  "figures": [
+    "Figure12_2011_enriched_supporting_auc.png",
+    "Figure13_2011_enriched_supporting_dca.png",
+    "Figure14_strict_primary_auc.png",
+    "Figure15_strict_primary_bootstrap_increments.png",
+    "Figure16_strict_primary_recalibration.png",
+    "Figure17_strict_primary_decision_curves.png",
+    "Figure18_strict_primary_dca_uncertainty.png",
+    "Figure19_strict_primary_ablation.png",
+    "Figure20_components_and_posthoc_candidate.png",
+    "Figure21_strict_primary_time_dependent_ipcw.png",
+    "FigureS1_ridge_penalty_sensitivity.png"
+  ],
+  "enriched2015_complete": true,
+  "enriched2020_complete": true,
+  "primary_complete": true,
+  "community_complete": true,
+  "ridge_complete": true,
+  "source": "Completed formal outputs only; no pilot or V5 target values",
+  "dca_bootstrap": 1000
+}

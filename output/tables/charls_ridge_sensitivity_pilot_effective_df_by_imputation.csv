@@ -1,0 +1,7 @@
+﻿imputation,C,model,effective_df_including_intercept,fitted_parameters_including_intercept,nonconverged
+1,0.1,core_fpg,14.429798469662401,17,0
+1,0.1,enriched_fpg,32.75666635202143,37,0
+1,0.1,enriched_fpg_tyg_mean,33.661956174599524,38,0
+1,1.0,core_fpg,16.536823594017733,17,0
+1,1.0,enriched_fpg,36.31476100875722,37,0
+1,1.0,enriched_fpg_tyg_mean,37.30197632409019,38,0

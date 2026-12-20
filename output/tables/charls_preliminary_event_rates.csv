@@ -1,0 +1,10 @@
+﻿group,n_landmark,n_outcome_valid,incident_cmm,event_percent,median_tyg_mean
+Overall,2682,2423,237,9.781262897234832,8.490641
+Trajectory: stable_low,922,833,57,6.842737094837935,8.110293500000001
+Trajectory: decreasing,420,368,31,8.423913043478262,8.494713
+Trajectory: increasing,419,387,35,9.043927648578812,8.489302
+Trajectory: stable_high,921,835,114,13.652694610778443,8.992638
+Two-measurement TyG mean: Q1,671,603,32,5.306799336650083,8.020443
+Two-measurement TyG mean: Q2,670,601,55,9.151414309484194,8.336891
+Two-measurement TyG mean: Q3,670,605,55,9.090909090909092,8.640446
+Two-measurement TyG mean: Q4,671,614,95,15.472312703583063,9.143789

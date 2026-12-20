@@ -1,0 +1,12 @@
+{
+  "strict_id_set_matches_original": true,
+  "strict_n": 2682,
+  "mixed_n": 4561,
+  "baseline_cmmfree_n": 9086,
+  "baseline_zero_n": 6486,
+  "strict_tyg_median_2011": 8.479194641113281,
+  "strict_tyg_median_2015": 8.48684024810791,
+  "strict_unique_ids": true,
+  "mixed_unique_ids": true,
+  "baseline_unique_ids": true
+}

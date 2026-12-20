@@ -1,0 +1,71 @@
+{
+  "baseline_n": 9086,
+  "transitions_n": 78195,
+  "imputations": 20,
+  "all_converged": true,
+  "convergence": [
+    {
+      "model": "M2_demographic_region",
+      "transition": "0_to_1",
+      "all_converged": true
+    },
+    {
+      "model": "M2_demographic_region",
+      "transition": "0_to_CMM",
+      "all_converged": true
+    },
+    {
+      "model": "M2_demographic_region",
+      "transition": "0_to_Death",
+      "all_converged": true
+    },
+    {
+      "model": "M2_demographic_region",
+      "transition": "1_to_CMM",
+      "all_converged": true
+    },
+    {
+      "model": "M2_demographic_region",
+      "transition": "1_to_Death",
+      "all_converged": true
+    },
+    {
+      "model": "M2_demographic_region",
+      "transition": "CMM_to_Death",
+      "all_converged": true
+    },
+    {
+      "model": "M3_plus_lifestyle_anthropometry",
+      "transition": "0_to_1",
+      "all_converged": true
+    },
+    {
+      "model": "M3_plus_lifestyle_anthropometry",
+      "transition": "0_to_CMM",
+      "all_converged": true
+    },
+    {
+      "model": "M3_plus_lifestyle_anthropometry",
+      "transition": "0_to_Death",
+      "all_converged": true
+    },
+    {
+      "model": "M3_plus_lifestyle_anthropometry",
+      "transition": "1_to_CMM",
+      "all_converged": true
+    },
+    {
+      "model": "M3_plus_lifestyle_anthropometry",
+      "transition": "1_to_Death",
+      "all_converged": true
+    },
+    {
+      "model": "M3_plus_lifestyle_anthropometry",
+      "transition": "CMM_to_Death",
+      "all_converged": true
+    }
+  ],
+  "estimand": "Cause-specific discrete-wave transition odds ratios among observed risk sets; not continuous-time Cox or Fine-Gray estimates",
+  "death_rule": "Wave-specific death indicator used only when next disease state is unknown; identified death is absorbing in observed occupancy",
+  "occupancy": "Observed, not model-predicted; unknown state retained"
+}

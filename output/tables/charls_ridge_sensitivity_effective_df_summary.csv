@@ -1,0 +1,19 @@
+﻿C,model,effective_df_median,effective_df_min,effective_df_max,fitted_parameters,imputations,nonconverged,note
+0.03,core_fpg,12.02866407495996,12.021649143862051,12.031085186577183,17,10,0,Full-data descriptive effective-df calculation; not a validation performance estimate
+0.03,enriched_fpg,27.947058684334394,27.926462755583366,27.954654984609043,37,10,0,Full-data descriptive effective-df calculation; not a validation performance estimate
+0.03,enriched_fpg_tyg_mean,28.712068343417762,28.69386718265953,28.719784667307383,38,10,0,Full-data descriptive effective-df calculation; not a validation performance estimate
+0.1,core_fpg,14.42969028566457,14.424725202385918,14.432368665728193,17,10,0,Full-data descriptive effective-df calculation; not a validation performance estimate
+0.1,enriched_fpg,32.749003664929866,32.7371653496757,32.76019061964328,37,10,0,Full-data descriptive effective-df calculation; not a validation performance estimate
+0.1,enriched_fpg_tyg_mean,33.65586584156836,33.64371879569221,33.66694099238751,38,10,0,Full-data descriptive effective-df calculation; not a validation performance estimate
+0.3,core_fpg,15.77581672498859,15.773190711847272,15.778070475617792,17,10,0,Full-data descriptive effective-df calculation; not a validation performance estimate
+0.3,enriched_fpg,35.100237196598485,35.094670437595816,35.11021552236424,37,10,0,Full-data descriptive effective-df calculation; not a validation performance estimate
+0.3,enriched_fpg_tyg_mean,36.06334037973973,36.05742386635213,36.073292673861786,38,10,0,Full-data descriptive effective-df calculation; not a validation performance estimate
+1.0,core_fpg,16.536739230711493,16.53561286446552,16.537879097773537,17,10,0,Full-data descriptive effective-df calculation; not a validation performance estimate
+1.0,enriched_fpg,36.312354647160156,36.30986376953623,36.31666704608858,37,10,0,Full-data descriptive effective-df calculation; not a validation performance estimate
+1.0,enriched_fpg_tyg_mean,37.29963410326637,37.29710918786907,37.30397128843477,38,10,0,Full-data descriptive effective-df calculation; not a validation performance estimate
+3.0,core_fpg,16.829578408661106,16.829130997420073,16.830015648445425,17,10,0,Full-data descriptive effective-df calculation; not a validation performance estimate
+3.0,enriched_fpg,36.752660413443515,36.75151974898861,36.75410052641093,37,10,0,Full-data descriptive effective-df calculation; not a validation performance estimate
+3.0,enriched_fpg_tyg_mean,37.74814648715801,37.74698939157163,37.74962838534878,38,10,0,Full-data descriptive effective-df calculation; not a validation performance estimate
+10.0,core_fpg,16.946717398372947,16.94657152621719,16.946853498309043,17,10,0,Full-data descriptive effective-df calculation; not a validation performance estimate
+10.0,enriched_fpg,36.92347228895765,36.92307968142633,36.92388835427373,37,10,0,Full-data descriptive effective-df calculation; not a validation performance estimate
+10.0,enriched_fpg_tyg_mean,37.922079312017004,37.921681209375485,37.9225130819708,38,10,0,Full-data descriptive effective-df calculation; not a validation performance estimate

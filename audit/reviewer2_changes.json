@@ -1,0 +1,79 @@
+{
+  "reviewer": 2,
+  "scope": "Logic, estimand, validation and internal numerical consistency",
+  "change_count": 12,
+  "changes": [
+    {
+      "location": "60E8944E",
+      "reason": "Clarify model comparators and validation estimands in the abstract",
+      "before": " NHANES included 11,181 participants and 1,556 CMM cases. The adjusted odds ratio per standard deviation of TyG was 1.87 (95% CI 1.69–2.07). CHARLS mixed analyses included 4,095 participants and 837 events. Mean-TyG odds were 1.29 (1.18–1.41). The strict cohort included 2,423 participants and 237 events. Mean AUCs were 0.6547 for core clinical variables plus FPG, 0.7374 for enriched clinical variables, and 0.7410 after mean TyG. Clinical enrichment increased AUC by 0.0835 (0.0501–0.1184). The residual mean-TyG increment was 0.0034 (−0.0016–0.0080). Five-year IPCW AUC was 0.7437 (0.7086–0.7743).",
+      "after": " NHANES included 11,181 participants and 1,556 CMM cases. The adjusted odds ratio per standard deviation of TyG was 1.87 (95% CI 1.69–2.07). CHARLS mixed analyses included 4,095 participants and 837 events. Mean-TyG odds were 1.29 (1.18–1.41). The strict cohort included 2,423 participants and 237 events. During repeated individual cross-validation, mean AUCs were 0.6547 for core clinical variables plus FPG, 0.7374 for enriched clinical variables plus FPG, and 0.7410 after adding mean TyG. The paired clinical-enrichment increment was 0.0835 (0.0501–0.1184), and the residual mean-TyG increment was 0.0034 (−0.0016–0.0080). Five-year individual-validation IPCW AUC for the mean-TyG model was 0.7437 (0.7086–0.7743)."
+    },
+    {
+      "location": "node-local",
+      "reason": "Remove ambiguity about whether FPG belongs to the core model",
+      "before": "]. The core clinical model included age, sex, education, marital status, residence, and region. Smoking, alcohol use, body mass index, waist circumference, cancer, liver disease, and FPG were also included. The enriched model added HbA1c, HDL-C, LDL-C, and renal-function markers. Estimated glomerular filtration rate used the CKD-EPI 2021 equation [",
+      "after": "]. The core model included age, sex, education, marital status, residence, region, smoking, alcohol use, body mass index, waist circumference, cancer, liver disease, and FPG. The enriched model added HbA1c, HDL-C, LDL-C, and renal-function markers. Estimated glomerular filtration rate used the CKD-EPI 2021 equation ["
+    },
+    {
+      "location": "6E209730",
+      "reason": "Distinguish reduced-repeat validation from full-data effective-df calculations",
+      "before": "Clinical-block ablation and a post hoc no-renal candidate were exploratory. The no-renal candidate emerged after inspection of block contributions. Its interval therefore omitted candidate-selection uncertainty. A reduced sensitivity analysis used five repeats of five-fold cross-validation and five imputations. Six ridge penalties from 0.03 to 10 evaluated regularization and effective degrees of freedom. This sensitivity analysis did not redefine the frozen primary model.",
+      "after": "Clinical-block ablation and a post hoc no-renal candidate were exploratory. The no-renal candidate emerged after inspection of block contributions. Its interval therefore omitted candidate-selection uncertainty. Reduced-repeat performance sensitivity used five repeats of five-fold cross-validation and five training-fold imputations. Six ridge penalties from 0.03 to 10 were evaluated. Accompanying full-data descriptive effective-degrees-of-freedom calculations used 10 imputations and were not validation performance estimates. These sensitivity analyses did not redefine the frozen primary model."
+    },
+    {
+      "location": "647B8028",
+      "reason": "Clarify the paired-increment calculation and its relationship to repeat-mean AUC",
+      "before": "Paired increments quantified these contrasts directly. For 2011→2015, TyG-minus-FPG ΔAUC was 0.0199 (95% CI −0.0044–0.0431). Adding both markers to FPG increased AUC by 0.0252 (0.0074–0.0435). Corresponding 2011→2020 increments were 0.0048 (−0.0111–0.0194) and 0.0116 (0.0023–0.0214). The longer horizon therefore produced a smaller TyG-minus-FPG point estimate. Nonlinear TyG did not improve discrimination beyond its linear counterpart in either supporting analysis.",
+      "after": "Paired increments quantified these contrasts directly. For 2011→2015, TyG-minus-FPG ΔAUC was 0.0199 (95% CI −0.0044–0.0431). Adding both markers to FPG increased AUC by 0.0252 (0.0074–0.0435). Corresponding 2011→2020 increments were 0.0048 (−0.0111–0.0194) and 0.0116 (0.0023–0.0214). The longer horizon therefore produced a smaller TyG-minus-FPG point estimate. Nonlinear TyG did not improve discrimination beyond its linear counterpart in either supporting analysis. Paired increments were calculated from frozen 20-repeat mean out-of-fold predictions and need not equal arithmetic differences between separately summarized repeat-mean AUCs."
+    },
+    {
+      "location": "3CA1D542",
+      "reason": "Clarify why IPCW and binary paired increments coincide",
+      "before": "Before recalibration, the mean-TyG model had a calibration slope of 0.83 and observed/expected ratio of 1.00. After community cross-fitted recalibration, the slope was 0.97 and the ratio remained 1.00. Ranking and AUC remained unchanged by construction. Five-year individual-validation IPCW AUCs were 0.6569 (0.6181–0.6920) for core+FPG and 0.7404 (0.7045–0.7716) for enriched+FPG. Mean TyG reached 0.7437 (0.7086–0.7743), with residual ΔAUC of 0.0034 (−0.0016–0.0080).",
+      "after": "Before recalibration, the mean-TyG model had a calibration slope of 0.83 and observed/expected ratio of 1.00. After community cross-fitted recalibration, the slope was 0.97 and the ratio remained 1.00. Ranking and AUC remained unchanged by construction. Five-year individual-validation IPCW AUCs were 0.6569 (0.6181–0.6920) for core+FPG and 0.7404 (0.7045–0.7716) for enriched+FPG. Mean TyG reached 0.7437 (0.7086–0.7743), with residual ΔAUC of 0.0034 (−0.0016–0.0080). No earlier censoring or competing deaths occurred in this binary evaluable set; consequently, the paired IPCW increments coincided with the binary increments."
+    },
+    {
+      "location": "25D07CF6",
+      "reason": "Clarify ablation estimands and post hoc comparison direction",
+      "before": "Clinical-block ablation identified greater dependence on blood pressure and functional predictors than on individual laboratory blocks. Removing blood pressure and pulse reduced AUC by 0.0379 (0.0156–0.0609). Removing physical and psychological function reduced AUC by 0.0343 (0.0158–0.0545). The post hoc no-renal candidate differed from the frozen model by 0.0034 (0.0003–0.0067). This candidate remains exploratory because selection uncertainty was absent from its interval.",
+      "after": "Clinical-block ablation identified greater dependence on blood pressure and functional predictors than on individual laboratory blocks. In paired mean-out-of-fold analyses, removing blood pressure and pulse reduced AUC by 0.0379 (community-bootstrap 95% CI 0.0156–0.0609). Removing physical and psychological function reduced AUC by 0.0343 (0.0158–0.0545). The post hoc no-renal candidate had a 0.0034 higher AUC than the frozen model (0.0003–0.0067). This candidate remains exploratory because selection uncertainty was absent from its interval."
+    },
+    {
+      "location": "7F68C45A",
+      "reason": "Report effective-df provenance without implying a cross-validation estimate",
+      "before": "At the frozen C=1, median effective degrees of freedom were 37.30 among 38 fitted parameters. This estimate included the intercept and came from the reduced-repeat ridge sensitivity analysis. This result indicates substantial model flexibility relative to 237 events. Full primary validation nevertheless retained the frozen penalty and all 20 repeats.",
+      "after": "At the frozen C=1, median effective degrees of freedom were 37.30 among 38 fitted parameters, including the intercept. This full-data descriptive calculation used 10 imputations and accompanied the ridge sensitivity analysis; it was not a validation performance estimate. The result indicates substantial model flexibility relative to 237 events. Full primary validation nevertheless retained the frozen penalty and all 20 repeats."
+    },
+    {
+      "location": "Table 1 row 3 column 2",
+      "reason": "Recalculate unweighted percentage from displayed counts",
+      "before": "237 (9.80%)",
+      "after": "237 (9.78%)"
+    },
+    {
+      "location": "Table 1 row 3 column 3",
+      "reason": "Recalculate unweighted percentage from displayed counts",
+      "before": "837 (20.40%)",
+      "after": "837 (20.44%)"
+    },
+    {
+      "location": "Table 1 row 3 column 4",
+      "reason": "Recalculate unweighted percentage from displayed counts",
+      "before": "934 (17.40%)",
+      "after": "934 (17.36%)"
+    },
+    {
+      "location": "Table 1 row 4 column 2",
+      "reason": "Recalculate unweighted percentage from displayed counts",
+      "before": "1291 (53.40%)",
+      "after": "1291 (53.28%)"
+    },
+    {
+      "location": "Table 1 row 4 column 3",
+      "reason": "Recalculate unweighted percentage from displayed counts",
+      "before": "2290 (56.00%)",
+      "after": "2290 (55.92%)"
+    }
+  ]
+}

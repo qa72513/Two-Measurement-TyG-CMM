@@ -1,0 +1,16 @@
+{
+  "figures": [
+    "Figure1_NHANES_dose_response.png",
+    "Figure2_CHARLS_trajectories.png",
+    "Figure3_multistate_transitions.png",
+    "Figure4_predicted_state_occupancy.png",
+    "Figure5_competing_risks.png"
+  ],
+  "tables": [
+    "Table2_primary_associations.csv",
+    "Table3_multistate_transitions.csv",
+    "Table3_predicted_state_occupancy.csv",
+    "Table4_competing_risks_and_sensitivity.csv"
+  ],
+  "source": "Directly formatted from verified analysis output; no V5 target values copied"
+}

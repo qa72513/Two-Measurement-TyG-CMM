@@ -1,0 +1,73 @@
+﻿variable,cohort,value,nonmissing_n
+"Participants, n",CHARLS strict landmark,"2,423",2423
+"CMM, n (%)",CHARLS strict landmark,237 (9.8%),2423
+"Female, n (%)",CHARLS strict landmark,1291 (53.4%),2419
+"Current smoker, n (%)",CHARLS strict landmark,695 (28.7%),2423
+"Age, years",CHARLS strict landmark,60.9 ± 8.2,2423
+"BMI, kg/m²",CHARLS strict landmark,23.2 ± 3.7,2395
+"Waist circumference, cm",CHARLS strict landmark,84.3 ± 9.8,2343
+"HbA1c, %",CHARLS strict landmark,5.8 ± 0.6,2421
+"HDL-C, mg/dL",CHARLS strict landmark,52.6 ± 11.8,2423
+"LDL-C, mg/dL",CHARLS strict landmark,102.8 ± 28.2,2423
+"eGFR, mL/min/1.73m²",CHARLS strict landmark,95.1 ± 13.9,2423
+"CRP, mg/L",CHARLS strict landmark,2.4 ± 4.8,2423
+"Systolic BP, mmHg",CHARLS strict landmark,123.3 ± 17.0,2403
+"Diastolic BP, mmHg",CHARLS strict landmark,73.5 ± 10.2,2405
+"Current fasting glucose, mg/dL",CHARLS strict landmark,95.1 ± 17.7,2423
+"Current triglycerides, mg/dL",CHARLS strict landmark,128.9 ± 80.8,2423
+TyG 2011,CHARLS strict landmark,8.55 ± 0.59,2423
+TyG 2015,CHARLS strict landmark,8.57 ± 0.56,2423
+Two-measurement mean TyG,CHARLS strict landmark,8.56 ± 0.51,2423
+"Participants, n",CHARLS mixed landmark,"4,095",4095
+"CMM, n (%)",CHARLS mixed landmark,837 (20.4%),4095
+"Female, n (%)",CHARLS mixed landmark,2290 (56.0%),4091
+"Current smoker, n (%)",CHARLS mixed landmark,1080 (26.4%),4095
+"Age, years",CHARLS mixed landmark,61.9 ± 8.3,4095
+"BMI, kg/m²",CHARLS mixed landmark,23.7 ± 3.9,4042
+"Waist circumference, cm",CHARLS mixed landmark,85.7 ± 10.2,3966
+"HbA1c, %",CHARLS mixed landmark,5.9 ± 0.8,4090
+"HDL-C, mg/dL",CHARLS mixed landmark,52.1 ± 11.7,4095
+"LDL-C, mg/dL",CHARLS mixed landmark,103.3 ± 28.1,4093
+"eGFR, mL/min/1.73m²",CHARLS mixed landmark,93.9 ± 14.6,4095
+"CRP, mg/L",CHARLS mixed landmark,2.5 ± 5.3,4094
+"Systolic BP, mmHg",CHARLS mixed landmark,127.9 ± 19.4,4048
+"Diastolic BP, mmHg",CHARLS mixed landmark,75.3 ± 11.1,4050
+"Current fasting glucose, mg/dL",CHARLS mixed landmark,98.2 ± 25.6,4095
+"Current triglycerides, mg/dL",CHARLS mixed landmark,135.5 ± 84.2,4095
+TyG 2011,CHARLS mixed landmark,8.63 ± 0.63,4095
+TyG 2015,CHARLS mixed landmark,8.64 ± 0.59,4095
+Two-measurement mean TyG,CHARLS mixed landmark,8.63 ± 0.55,4095
+"Participants, n",CHARLS 2011 zero disease,"5,379",5379
+"CMM, n (%)",CHARLS 2011 zero disease,934 (17.4%),5379
+"Female, n (%)",CHARLS 2011 zero disease,2856 (53.1%),5374
+"Current smoker, n (%)",CHARLS 2011 zero disease,1632 (30.3%),5378
+"Age, years",CHARLS 2011 zero disease,57.3 ± 8.5,5379
+"BMI, kg/m²",CHARLS 2011 zero disease,23.0 ± 3.5,4641
+"Waist circumference, cm",CHARLS 2011 zero disease,83.6 ± 9.3,4600
+"HbA1c, %",CHARLS 2011 zero disease,5.2 ± 0.6,5334
+"HDL-C, mg/dL",CHARLS 2011 zero disease,52.4 ± 15.2,5379
+"LDL-C, mg/dL",CHARLS 2011 zero disease,117.0 ± 33.6,5373
+"eGFR, mL/min/1.73m²",CHARLS 2011 zero disease,98.0 ± 12.8,5376
+"CRP, mg/L",CHARLS 2011 zero disease,2.3 ± 6.6,5379
+"Systolic BP, mmHg",CHARLS 2011 zero disease,125.2 ± 18.6,4672
+"Diastolic BP, mmHg",CHARLS 2011 zero disease,73.8 ± 11.2,4672
+"Fasting glucose, mg/dL",CHARLS 2011 zero disease,105.4 ± 26.0,5379
+"Triglycerides, mg/dL",CHARLS 2011 zero disease,123.1 ± 96.4,5379
+TyG 2011,CHARLS 2011 zero disease,8.59 ± 0.62,5379
+"Participants, n",NHANES five cycles,"11,181",11181
+"CMM, n (%)",NHANES five cycles,"1,556 (9.9% weighted)",11181
+"Female, n (%)",NHANES five cycles,5706 (51.1% weighted),11181
+"Current smoker, n (%)",NHANES five cycles,2234 (20.2% weighted),11170
+"Age, years",NHANES five cycles,47.5 ± 16.9,11181
+"BMI, kg/m²",NHANES five cycles,29.0 ± 6.8,11027
+"Waist circumference, cm",NHANES five cycles,99.1 ± 16.6,10761
+"HbA1c, %",NHANES five cycles,5.6 ± 0.9,11155
+"HDL-C, mg/dL",NHANES five cycles,54.6 ± 16.6,11181
+"LDL-C, mg/dL",NHANES five cycles,114.1 ± 35.2,10989
+"eGFR, mL/min/1.73m²",NHANES five cycles,96.4 ± 20.7,11141
+"CRP, mg/L",NHANES five cycles,3.9 ± 7.6,11160
+"Systolic BP, mmHg",NHANES five cycles,121.8 ± 17.2,10790
+"Diastolic BP, mmHg",NHANES five cycles,70.2 ± 11.1,10730
+"Fasting glucose, mg/dL",NHANES five cycles,106.9 ± 30.5,11181
+"Triglycerides, mg/dL",NHANES five cycles,124.8 ± 102.2,11181
+TyG,NHANES five cycles,8.59 ± 0.66,11181

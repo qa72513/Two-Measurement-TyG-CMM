@@ -1,0 +1,11 @@
+{
+  "imputations": 20,
+  "n": 11181,
+  "events": 1556,
+  "missing_covariate_cells_before": 2887,
+  "all_covariates_imputed": true,
+  "all_models_converged": true,
+  "tyg_or": 1.8675543060478552,
+  "complete_case_or_for_comparison": 1.87966814753803,
+  "note": "Cross-sectional association sensitivity analysis; not longitudinal validation"
+}

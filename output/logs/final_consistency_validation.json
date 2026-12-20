@@ -1,0 +1,1439 @@
+{
+  "status": "passed",
+  "checks_passed": 286,
+  "checks": [
+    {
+      "check": "primary: 20 repeats",
+      "passed": true,
+      "detail": "20"
+    },
+    {
+      "check": "primary: folds",
+      "passed": true,
+      "detail": "10"
+    },
+    {
+      "check": "primary: 10 imputations",
+      "passed": true,
+      "detail": "10"
+    },
+    {
+      "check": "primary: finite validation flag",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "primary: missingness validation flag",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "primary: converged",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "check": "primary: completed archive repeats",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "primary: archive dimensions",
+      "passed": true,
+      "detail": "(20, 2423, 18)"
+    },
+    {
+      "check": "primary: all OOF finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "primary: OOF probabilities",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "primary: unique IDs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "primary: event count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "primary: community count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "primary: repeat performance rows",
+      "passed": true,
+      "detail": "360"
+    },
+    {
+      "check": "primary: all summaries use 20 repeats",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "primary: finite performance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "primary: training missingness resolved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "primary: test missingness resolved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "primary: convergence log zero",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "primary: 1000 bootstrap replicates",
+      "passed": true,
+      "detail": "1000"
+    },
+    {
+      "check": "community: 20 repeats",
+      "passed": true,
+      "detail": "20"
+    },
+    {
+      "check": "community: folds",
+      "passed": true,
+      "detail": "5"
+    },
+    {
+      "check": "community: 10 imputations",
+      "passed": true,
+      "detail": "10"
+    },
+    {
+      "check": "community: finite validation flag",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "community: missingness validation flag",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "community: converged",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "check": "community: completed archive repeats",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "community: archive dimensions",
+      "passed": true,
+      "detail": "(20, 2423, 18)"
+    },
+    {
+      "check": "community: all OOF finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "community: OOF probabilities",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "community: unique IDs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "community: event count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "community: community count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "community: repeat performance rows",
+      "passed": true,
+      "detail": "360"
+    },
+    {
+      "check": "community: all summaries use 20 repeats",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "community: finite performance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "community: training missingness resolved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "community: test missingness resolved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "community: convergence log zero",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "community: 1000 bootstrap replicates",
+      "passed": true,
+      "detail": "1000"
+    },
+    {
+      "check": "mixed_simple: 20 repeats",
+      "passed": true,
+      "detail": "20"
+    },
+    {
+      "check": "mixed_simple: folds",
+      "passed": true,
+      "detail": "10"
+    },
+    {
+      "check": "mixed_simple: 10 imputations",
+      "passed": true,
+      "detail": "10"
+    },
+    {
+      "check": "mixed_simple: finite validation flag",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "mixed_simple: missingness validation flag",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "mixed_simple: converged",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "check": "mixed_simple: completed archive repeats",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "mixed_simple: archive dimensions",
+      "passed": true,
+      "detail": "(20, 4095, 9)"
+    },
+    {
+      "check": "mixed_simple: all OOF finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "mixed_simple: OOF probabilities",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "mixed_simple: unique IDs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "mixed_simple: event count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "mixed_simple: community count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "mixed_simple: repeat performance rows",
+      "passed": true,
+      "detail": "180"
+    },
+    {
+      "check": "mixed_simple: all summaries use 20 repeats",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "mixed_simple: finite performance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "mixed_simple: training missingness resolved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "mixed_simple: test missingness resolved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "mixed_simple: convergence log zero",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "mixed_simple: 1000 bootstrap replicates",
+      "passed": true,
+      "detail": "1000"
+    },
+    {
+      "check": "baseline2015_simple: 20 repeats",
+      "passed": true,
+      "detail": "20"
+    },
+    {
+      "check": "baseline2015_simple: folds",
+      "passed": true,
+      "detail": "10"
+    },
+    {
+      "check": "baseline2015_simple: 10 imputations",
+      "passed": true,
+      "detail": "10"
+    },
+    {
+      "check": "baseline2015_simple: finite validation flag",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2015_simple: missingness validation flag",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2015_simple: converged",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "check": "baseline2015_simple: completed archive repeats",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2015_simple: archive dimensions",
+      "passed": true,
+      "detail": "(20, 5726, 7)"
+    },
+    {
+      "check": "baseline2015_simple: all OOF finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2015_simple: OOF probabilities",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2015_simple: unique IDs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2015_simple: event count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2015_simple: community count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2015_simple: repeat performance rows",
+      "passed": true,
+      "detail": "140"
+    },
+    {
+      "check": "baseline2015_simple: all summaries use 20 repeats",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2015_simple: finite performance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2015_simple: training missingness resolved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2015_simple: test missingness resolved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2015_simple: convergence log zero",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2015_simple: 1000 bootstrap replicates",
+      "passed": true,
+      "detail": "1000"
+    },
+    {
+      "check": "baseline2020_simple: 20 repeats",
+      "passed": true,
+      "detail": "20"
+    },
+    {
+      "check": "baseline2020_simple: folds",
+      "passed": true,
+      "detail": "10"
+    },
+    {
+      "check": "baseline2020_simple: 10 imputations",
+      "passed": true,
+      "detail": "10"
+    },
+    {
+      "check": "baseline2020_simple: finite validation flag",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2020_simple: missingness validation flag",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2020_simple: converged",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "check": "baseline2020_simple: completed archive repeats",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2020_simple: archive dimensions",
+      "passed": true,
+      "detail": "(20, 5379, 7)"
+    },
+    {
+      "check": "baseline2020_simple: all OOF finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2020_simple: OOF probabilities",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2020_simple: unique IDs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2020_simple: event count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2020_simple: community count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2020_simple: repeat performance rows",
+      "passed": true,
+      "detail": "140"
+    },
+    {
+      "check": "baseline2020_simple: all summaries use 20 repeats",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2020_simple: finite performance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2020_simple: training missingness resolved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2020_simple: test missingness resolved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2020_simple: convergence log zero",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2020_simple: 1000 bootstrap replicates",
+      "passed": true,
+      "detail": "1000"
+    },
+    {
+      "check": "baseline2015_enriched: 20 repeats",
+      "passed": true,
+      "detail": "20"
+    },
+    {
+      "check": "baseline2015_enriched: folds",
+      "passed": true,
+      "detail": "10"
+    },
+    {
+      "check": "baseline2015_enriched: 10 imputations",
+      "passed": true,
+      "detail": "10"
+    },
+    {
+      "check": "baseline2015_enriched: finite validation flag",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2015_enriched: missingness validation flag",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2015_enriched: converged",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "check": "baseline2015_enriched: completed archive repeats",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2015_enriched: archive dimensions",
+      "passed": true,
+      "detail": "(20, 5726, 20)"
+    },
+    {
+      "check": "baseline2015_enriched: all OOF finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2015_enriched: OOF probabilities",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2015_enriched: unique IDs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2015_enriched: event count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2015_enriched: community count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2015_enriched: repeat performance rows",
+      "passed": true,
+      "detail": "400"
+    },
+    {
+      "check": "baseline2015_enriched: all summaries use 20 repeats",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2015_enriched: finite performance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2015_enriched: training missingness resolved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2015_enriched: test missingness resolved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2015_enriched: convergence log zero",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2015_enriched: 1000 bootstrap replicates",
+      "passed": true,
+      "detail": "1000"
+    },
+    {
+      "check": "baseline2020_enriched: 20 repeats",
+      "passed": true,
+      "detail": "20"
+    },
+    {
+      "check": "baseline2020_enriched: folds",
+      "passed": true,
+      "detail": "10"
+    },
+    {
+      "check": "baseline2020_enriched: 10 imputations",
+      "passed": true,
+      "detail": "10"
+    },
+    {
+      "check": "baseline2020_enriched: finite validation flag",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2020_enriched: missingness validation flag",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2020_enriched: converged",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "check": "baseline2020_enriched: completed archive repeats",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2020_enriched: archive dimensions",
+      "passed": true,
+      "detail": "(20, 5379, 20)"
+    },
+    {
+      "check": "baseline2020_enriched: all OOF finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2020_enriched: OOF probabilities",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2020_enriched: unique IDs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2020_enriched: event count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2020_enriched: community count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2020_enriched: repeat performance rows",
+      "passed": true,
+      "detail": "400"
+    },
+    {
+      "check": "baseline2020_enriched: all summaries use 20 repeats",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2020_enriched: finite performance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2020_enriched: training missingness resolved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2020_enriched: test missingness resolved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2020_enriched: convergence log zero",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2020_enriched: 1000 bootstrap replicates",
+      "passed": true,
+      "detail": "1000"
+    },
+    {
+      "check": "primary: IPCW source repeats",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "primary: IPCW bootstrap setting",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "primary: IPCW communities",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "primary: horizon CMM count",
+      "passed": true,
+      "detail": "{'horizon_years': 5.0, 'cmm_events_before_horizon': 237, 'competing_deaths_before_horizon': 0, 'censored_before_horizon': 0, 'controls_at_horizon': 2186}"
+    },
+    {
+      "check": "primary: no early competing death",
+      "passed": true,
+      "detail": "{'horizon_years': 5.0, 'cmm_events_before_horizon': 237, 'competing_deaths_before_horizon': 0, 'censored_before_horizon': 0, 'controls_at_horizon': 2186}"
+    },
+    {
+      "check": "primary: no early censoring",
+      "passed": true,
+      "detail": "{'horizon_years': 5.0, 'cmm_events_before_horizon': 237, 'competing_deaths_before_horizon': 0, 'censored_before_horizon': 0, 'controls_at_horizon': 2186}"
+    },
+    {
+      "check": "primary: IPCW bootstrap rows",
+      "passed": true,
+      "detail": "1000"
+    },
+    {
+      "check": "primary: IPCW bootstrap valid counts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "primary: IPCW finite estimates",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "community: IPCW source repeats",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "community: IPCW bootstrap setting",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "community: IPCW communities",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "community: horizon CMM count",
+      "passed": true,
+      "detail": "{'horizon_years': 5.0, 'cmm_events_before_horizon': 237, 'competing_deaths_before_horizon': 0, 'censored_before_horizon': 0, 'controls_at_horizon': 2186}"
+    },
+    {
+      "check": "community: no early competing death",
+      "passed": true,
+      "detail": "{'horizon_years': 5.0, 'cmm_events_before_horizon': 237, 'competing_deaths_before_horizon': 0, 'censored_before_horizon': 0, 'controls_at_horizon': 2186}"
+    },
+    {
+      "check": "community: no early censoring",
+      "passed": true,
+      "detail": "{'horizon_years': 5.0, 'cmm_events_before_horizon': 237, 'competing_deaths_before_horizon': 0, 'censored_before_horizon': 0, 'controls_at_horizon': 2186}"
+    },
+    {
+      "check": "community: IPCW bootstrap rows",
+      "passed": true,
+      "detail": "1000"
+    },
+    {
+      "check": "community: IPCW bootstrap valid counts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "community: IPCW finite estimates",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "mixed_simple: IPCW source repeats",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "mixed_simple: IPCW bootstrap setting",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "mixed_simple: IPCW communities",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "mixed_simple: total CMM count",
+      "passed": true,
+      "detail": "837"
+    },
+    {
+      "check": "mixed_simple: binary-evaluable-set death caveat",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "check": "mixed_simple: IPCW bootstrap rows",
+      "passed": true,
+      "detail": "1000"
+    },
+    {
+      "check": "mixed_simple: IPCW bootstrap valid counts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "mixed_simple: IPCW finite estimates",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2015_simple: IPCW source repeats",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2015_simple: IPCW bootstrap setting",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2015_simple: IPCW communities",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2015_simple: horizon CMM count",
+      "passed": true,
+      "detail": "{'horizon_years': 4.0, 'cmm_events_before_horizon': 233, 'competing_deaths_before_horizon': 0, 'censored_before_horizon': 0, 'controls_at_horizon': 5493}"
+    },
+    {
+      "check": "baseline2015_simple: no early competing death",
+      "passed": true,
+      "detail": "{'horizon_years': 4.0, 'cmm_events_before_horizon': 233, 'competing_deaths_before_horizon': 0, 'censored_before_horizon': 0, 'controls_at_horizon': 5493}"
+    },
+    {
+      "check": "baseline2015_simple: no early censoring",
+      "passed": true,
+      "detail": "{'horizon_years': 4.0, 'cmm_events_before_horizon': 233, 'competing_deaths_before_horizon': 0, 'censored_before_horizon': 0, 'controls_at_horizon': 5493}"
+    },
+    {
+      "check": "baseline2015_simple: IPCW bootstrap rows",
+      "passed": true,
+      "detail": "1000"
+    },
+    {
+      "check": "baseline2015_simple: IPCW bootstrap valid counts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2015_simple: IPCW finite estimates",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2020_simple: IPCW source repeats",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2020_simple: IPCW bootstrap setting",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2020_simple: IPCW communities",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2020_simple: total CMM count",
+      "passed": true,
+      "detail": "934"
+    },
+    {
+      "check": "baseline2020_simple: binary-evaluable-set death caveat",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "check": "baseline2020_simple: IPCW bootstrap rows",
+      "passed": true,
+      "detail": "1000"
+    },
+    {
+      "check": "baseline2020_simple: IPCW bootstrap valid counts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2020_simple: IPCW finite estimates",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2015_enriched: IPCW source repeats",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2015_enriched: IPCW bootstrap setting",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2015_enriched: IPCW communities",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2015_enriched: horizon CMM count",
+      "passed": true,
+      "detail": "{'horizon_years': 4.0, 'cmm_events_before_horizon': 233, 'competing_deaths_before_horizon': 0, 'censored_before_horizon': 0, 'controls_at_horizon': 5493}"
+    },
+    {
+      "check": "baseline2015_enriched: no early competing death",
+      "passed": true,
+      "detail": "{'horizon_years': 4.0, 'cmm_events_before_horizon': 233, 'competing_deaths_before_horizon': 0, 'censored_before_horizon': 0, 'controls_at_horizon': 5493}"
+    },
+    {
+      "check": "baseline2015_enriched: no early censoring",
+      "passed": true,
+      "detail": "{'horizon_years': 4.0, 'cmm_events_before_horizon': 233, 'competing_deaths_before_horizon': 0, 'censored_before_horizon': 0, 'controls_at_horizon': 5493}"
+    },
+    {
+      "check": "baseline2015_enriched: IPCW bootstrap rows",
+      "passed": true,
+      "detail": "1000"
+    },
+    {
+      "check": "baseline2015_enriched: IPCW bootstrap valid counts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2015_enriched: IPCW finite estimates",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2020_enriched: IPCW source repeats",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2020_enriched: IPCW bootstrap setting",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2020_enriched: IPCW communities",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2020_enriched: horizon CMM count",
+      "passed": true,
+      "detail": "{'horizon_years': 9.0, 'cmm_events_before_horizon': 934, 'competing_deaths_before_horizon': 0, 'censored_before_horizon': 0, 'controls_at_horizon': 4445}"
+    },
+    {
+      "check": "baseline2020_enriched: no early competing death",
+      "passed": true,
+      "detail": "{'horizon_years': 9.0, 'cmm_events_before_horizon': 934, 'competing_deaths_before_horizon': 0, 'censored_before_horizon': 0, 'controls_at_horizon': 4445}"
+    },
+    {
+      "check": "baseline2020_enriched: no early censoring",
+      "passed": true,
+      "detail": "{'horizon_years': 9.0, 'cmm_events_before_horizon': 934, 'competing_deaths_before_horizon': 0, 'censored_before_horizon': 0, 'controls_at_horizon': 4445}"
+    },
+    {
+      "check": "baseline2020_enriched: IPCW bootstrap rows",
+      "passed": true,
+      "detail": "1000"
+    },
+    {
+      "check": "baseline2020_enriched: IPCW bootstrap valid counts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline2020_enriched: IPCW finite estimates",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ridge: reduced CV settings",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ridge: C grid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ridge: finite and missingness",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ridge: convergence",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ridge: OOF finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ridge: completed repeats",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ridge: repeat rows",
+      "passed": true,
+      "detail": "90"
+    },
+    {
+      "check": "ridge: 10 EDF imputations",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ridge: EDF convergence",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "final outputs: enriched2015_complete",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "final outputs: enriched2020_complete",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "final outputs: primary_complete",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "final outputs: community_complete",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "final outputs: ridge_complete",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "final outputs: DCA bootstrap",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DCA: bootstrap dimensions",
+      "passed": true,
+      "detail": "(1000, 59, 3)"
+    },
+    {
+      "check": "DCA: finite bootstrap",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "figure exists: Figure1_NHANES_dose_response.png",
+      "passed": true,
+      "detail": "166061"
+    },
+    {
+      "check": "figure dimensions: Figure1_NHANES_dose_response.png",
+      "passed": true,
+      "detail": "(2989, 1157)"
+    },
+    {
+      "check": "figure exists: Figure2_CHARLS_trajectories.png",
+      "passed": true,
+      "detail": "153219"
+    },
+    {
+      "check": "figure dimensions: Figure2_CHARLS_trajectories.png",
+      "passed": true,
+      "detail": "(2989, 1217)"
+    },
+    {
+      "check": "figure exists: Figure3_multistate_transitions.png",
+      "passed": true,
+      "detail": "112831"
+    },
+    {
+      "check": "figure dimensions: Figure3_multistate_transitions.png",
+      "passed": true,
+      "detail": "(2157, 1307)"
+    },
+    {
+      "check": "figure exists: Figure4_predicted_state_occupancy.png",
+      "passed": true,
+      "detail": "105288"
+    },
+    {
+      "check": "figure dimensions: Figure4_predicted_state_occupancy.png",
+      "passed": true,
+      "detail": "(2567, 1217)"
+    },
+    {
+      "check": "figure exists: Figure5_competing_risks.png",
+      "passed": true,
+      "detail": "100904"
+    },
+    {
+      "check": "figure dimensions: Figure5_competing_risks.png",
+      "passed": true,
+      "detail": "(2157, 1366)"
+    },
+    {
+      "check": "figure exists: Figure6_supporting_prediction_auc.png",
+      "passed": true,
+      "detail": "141339"
+    },
+    {
+      "check": "figure dimensions: Figure6_supporting_prediction_auc.png",
+      "passed": true,
+      "detail": "(4036, 1315)"
+    },
+    {
+      "check": "figure exists: Figure7_supporting_ipcw_increments.png",
+      "passed": true,
+      "detail": "142530"
+    },
+    {
+      "check": "figure dimensions: Figure7_supporting_ipcw_increments.png",
+      "passed": true,
+      "detail": "(4305, 1285)"
+    },
+    {
+      "check": "figure exists: Figure8_supporting_calibration.png",
+      "passed": true,
+      "detail": "199119"
+    },
+    {
+      "check": "figure dimensions: Figure8_supporting_calibration.png",
+      "passed": true,
+      "detail": "(3861, 1256)"
+    },
+    {
+      "check": "figure exists: Figure9_supporting_decision_curves.png",
+      "passed": true,
+      "detail": "264421"
+    },
+    {
+      "check": "figure dimensions: Figure9_supporting_decision_curves.png",
+      "passed": true,
+      "detail": "(4041, 1226)"
+    },
+    {
+      "check": "figure exists: Figure10_temporal_transport.png",
+      "passed": true,
+      "detail": "171652"
+    },
+    {
+      "check": "figure dimensions: Figure10_temporal_transport.png",
+      "passed": true,
+      "detail": "(3740, 1196)"
+    },
+    {
+      "check": "figure exists: Figure11_CHARLS_to_NHANES_transport.png",
+      "passed": true,
+      "detail": "196446"
+    },
+    {
+      "check": "figure dimensions: Figure11_CHARLS_to_NHANES_transport.png",
+      "passed": true,
+      "detail": "(3951, 1226)"
+    },
+    {
+      "check": "figure exists: Figure12_2011_enriched_supporting_auc.png",
+      "passed": true,
+      "detail": "114680"
+    },
+    {
+      "check": "figure dimensions: Figure12_2011_enriched_supporting_auc.png",
+      "passed": true,
+      "detail": "(3175, 1345)"
+    },
+    {
+      "check": "figure exists: Figure13_2011_enriched_supporting_dca.png",
+      "passed": true,
+      "detail": "224180"
+    },
+    {
+      "check": "figure dimensions: Figure13_2011_enriched_supporting_dca.png",
+      "passed": true,
+      "detail": "(2873, 1226)"
+    },
+    {
+      "check": "figure exists: Figure14_strict_primary_auc.png",
+      "passed": true,
+      "detail": "130598"
+    },
+    {
+      "check": "figure dimensions: Figure14_strict_primary_auc.png",
+      "passed": true,
+      "detail": "(3291, 1375)"
+    },
+    {
+      "check": "figure exists: Figure15_strict_primary_bootstrap_increments.png",
+      "passed": true,
+      "detail": "191283"
+    },
+    {
+      "check": "figure dimensions: Figure15_strict_primary_bootstrap_increments.png",
+      "passed": true,
+      "detail": "(3438, 2272)"
+    },
+    {
+      "check": "figure exists: Figure16_strict_primary_recalibration.png",
+      "passed": true,
+      "detail": "216576"
+    },
+    {
+      "check": "figure dimensions: Figure16_strict_primary_recalibration.png",
+      "passed": true,
+      "detail": "(3741, 1226)"
+    },
+    {
+      "check": "figure exists: Figure17_strict_primary_decision_curves.png",
+      "passed": true,
+      "detail": "159247"
+    },
+    {
+      "check": "figure dimensions: Figure17_strict_primary_decision_curves.png",
+      "passed": true,
+      "detail": "(2546, 1375)"
+    },
+    {
+      "check": "figure exists: Figure18_strict_primary_dca_uncertainty.png",
+      "passed": true,
+      "detail": "448133"
+    },
+    {
+      "check": "figure dimensions: Figure18_strict_primary_dca_uncertainty.png",
+      "passed": true,
+      "detail": "(3891, 1226)"
+    },
+    {
+      "check": "figure exists: Figure19_strict_primary_ablation.png",
+      "passed": true,
+      "detail": "109360"
+    },
+    {
+      "check": "figure dimensions: Figure19_strict_primary_ablation.png",
+      "passed": true,
+      "detail": "(2539, 1375)"
+    },
+    {
+      "check": "figure exists: Figure20_components_and_posthoc_candidate.png",
+      "passed": true,
+      "detail": "137741"
+    },
+    {
+      "check": "figure dimensions: Figure20_components_and_posthoc_candidate.png",
+      "passed": true,
+      "detail": "(3589, 1375)"
+    },
+    {
+      "check": "figure exists: Figure21_strict_primary_time_dependent_ipcw.png",
+      "passed": true,
+      "detail": "115651"
+    },
+    {
+      "check": "figure dimensions: Figure21_strict_primary_time_dependent_ipcw.png",
+      "passed": true,
+      "detail": "(4286, 1256)"
+    },
+    {
+      "check": "figure exists: FigureS1_ridge_penalty_sensitivity.png",
+      "passed": true,
+      "detail": "197319"
+    },
+    {
+      "check": "figure dimensions: FigureS1_ridge_penalty_sensitivity.png",
+      "passed": true,
+      "detail": "(3142, 1226)"
+    },
+    {
+      "check": "manuscript Markdown exists",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "manuscript DOCX exists",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "manuscript strict N traceable",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "manuscript NHANES N traceable",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "manuscript source rule",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "manuscript placeholder absent: To be completed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "manuscript placeholder absent: TODO",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "manuscript placeholder absent: [Author name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "manuscript placeholder absent: [Affiliation]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DOCX package CRC",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DOCX embeds 22 figures",
+      "passed": true,
+      "detail": "22"
+    },
+    {
+      "check": "DOCX title present",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DOCX table of contents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DOCX update fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DOCX page number",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DOCX headers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DOCX placeholder absent: To be completed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DOCX placeholder absent: TODO",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DOCX placeholder absent: [Author name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DOCX placeholder absent: [Affiliation]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DOCX content tables",
+      "passed": true,
+      "detail": "17"
+    },
+    {
+      "check": "DOCX content figures",
+      "passed": true,
+      "detail": "22"
+    },
+    {
+      "check": "DOCX table missing-value tokens",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "supporting outputs all cohorts",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "manuscript": "D:\\KimiData\\kimi\\tasks\\2026-12-19\\09-02-48-2fc01205\\1219\\delivery\\Two_Measurement_TyG_CMM_Manuscript.docx",
+  "figures": 22,
+  "prediction_configs": 7
+}

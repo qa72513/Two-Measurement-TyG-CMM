@@ -1,0 +1,26 @@
+# Raw or derived participant-level data are intentionally excluded
+output/derived/
+data/
+raw_data/
+*.npz
+*.npy
+*.parquet
+*.rds
+*.RData
+*.sav
+*.dta
+*.sas7bdat
+*.xpt
+*.sqlite
+*.db
+
+# Local tools, dependencies and office files
+tools/
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+.Rhistory
+.RData
+.DS_Store
+~$*

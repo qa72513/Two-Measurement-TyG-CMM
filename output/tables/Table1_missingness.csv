@@ -1,0 +1,49 @@
+﻿cohort,variable,n,missing_n,missing_percent
+CHARLS strict landmark,age,2423,0,0.0
+CHARLS strict landmark,bmi,2423,28,1.1555922410235244
+CHARLS strict landmark,crp_mg_l,2423,0,0.0
+CHARLS strict landmark,dbp,2423,18,0.7428807263722659
+CHARLS strict landmark,egfr_ckd_epi_2021,2423,0,0.0
+CHARLS strict landmark,hba1c,2423,2,0.08254230293025176
+CHARLS strict landmark,hdl_mg_dl,2423,0,0.0
+CHARLS strict landmark,ldl_mg_dl,2423,0,0.0
+CHARLS strict landmark,sbp,2423,20,0.8254230293025175
+CHARLS strict landmark,sex,2423,4,0.16508460586050352
+CHARLS strict landmark,smoking_status,2423,0,0.0
+CHARLS strict landmark,waist_cm,2423,80,3.30169211721007
+CHARLS mixed landmark,age,4095,0,0.0
+CHARLS mixed landmark,bmi,4095,53,1.2942612942612943
+CHARLS mixed landmark,crp_mg_l,4095,1,0.02442002442002442
+CHARLS mixed landmark,dbp,4095,45,1.098901098901099
+CHARLS mixed landmark,egfr_ckd_epi_2021,4095,0,0.0
+CHARLS mixed landmark,hba1c,4095,5,0.1221001221001221
+CHARLS mixed landmark,hdl_mg_dl,4095,0,0.0
+CHARLS mixed landmark,ldl_mg_dl,4095,2,0.04884004884004884
+CHARLS mixed landmark,sbp,4095,47,1.1477411477411479
+CHARLS mixed landmark,sex,4095,4,0.09768009768009768
+CHARLS mixed landmark,smoking_status,4095,0,0.0
+CHARLS mixed landmark,waist_cm,4095,129,3.15018315018315
+CHARLS 2011 zero disease,age,5379,0,0.0
+CHARLS 2011 zero disease,bmi,5379,738,13.720022308979365
+CHARLS 2011 zero disease,crp_mg_l,5379,0,0.0
+CHARLS 2011 zero disease,dbp,5379,707,13.143707008737685
+CHARLS 2011 zero disease,egfr_ckd_epi_2021,5379,3,0.055772448410485224
+CHARLS 2011 zero disease,hba1c,5379,45,0.8365867261572784
+CHARLS 2011 zero disease,hdl_mg_dl,5379,0,0.0
+CHARLS 2011 zero disease,ldl_mg_dl,5379,6,0.11154489682097045
+CHARLS 2011 zero disease,sbp,5379,707,13.143707008737685
+CHARLS 2011 zero disease,sex,5379,5,0.09295408068414203
+CHARLS 2011 zero disease,smoking_status,5379,1,0.018590816136828406
+CHARLS 2011 zero disease,waist_cm,5379,779,14.482245770589328
+NHANES five cycles,age,11181,0,0.0
+NHANES five cycles,bmi,11181,154,1.37733655308112
+NHANES five cycles,crp_mg_l,11181,21,0.18781862087469814
+NHANES five cycles,dbp,11181,451,4.0336284768804225
+NHANES five cycles,egfr_ckd_epi_2021,11181,40,0.35774975404704407
+NHANES five cycles,hba1c,11181,26,0.23253734013057867
+NHANES five cycles,hdl_mg_dl,11181,0,0.0
+NHANES five cycles,ldl_mg_dl,11181,192,1.7171988194258117
+NHANES five cycles,sbp,11181,391,3.4970038458098562
+NHANES five cycles,sex,11181,0,0.0
+NHANES five cycles,smoking_status,11181,11,0.09838118236293714
+NHANES five cycles,waist_cm,11181,420,3.7563724174939632

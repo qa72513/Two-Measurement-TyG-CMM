@@ -1,0 +1,13 @@
+﻿comparison,metric,estimate,ci_low,ci_high,method
+base_tyg_minus_fpg,delta_auc,-0.006439368934975986,-0.009335760482174132,-0.003424468772228939,Stratified PSU percentile bootstrap with survey weights
+base_tyg_minus_fpg,delta_brier,-0.00283343524230692,-0.0034967707273013495,-0.0021964189826904758,Stratified PSU percentile bootstrap with survey weights
+base_tyg_minus_fpg,continuous_nri,-0.007884339811443264,-0.055984359116040994,0.04380779255257301,Stratified PSU percentile bootstrap with survey weights
+base_tyg_minus_fpg,idi,-0.0257184086066595,-0.029441327647556782,-0.02181321917206244,Stratified PSU percentile bootstrap with survey weights
+clinical_tyg_minus_fpg,delta_auc,0.0010972667492410437,0.00040419684009505575,0.0018115502551726336,Stratified PSU percentile bootstrap with survey weights
+clinical_tyg_minus_fpg,delta_brier,-0.00012406927802174894,-0.00025601865050807503,1.1664629432042664e-05,Stratified PSU percentile bootstrap with survey weights
+clinical_tyg_minus_fpg,continuous_nri,0.27009800284704155,0.21888710340845788,0.32555710961596074,Stratified PSU percentile bootstrap with survey weights
+clinical_tyg_minus_fpg,idi,0.002067793534565099,0.0011992787850704275,0.0029926378973717587,Stratified PSU percentile bootstrap with survey weights
+clinical_fpg_tyg_minus_fpg,delta_auc,0.00046153450545893815,2.864647398691524e-05,0.0009279857366855992,Stratified PSU percentile bootstrap with survey weights
+clinical_fpg_tyg_minus_fpg,delta_brier,-0.0003084706046121988,-0.0003886748538785813,-0.0002353184730776451,Stratified PSU percentile bootstrap with survey weights
+clinical_fpg_tyg_minus_fpg,continuous_nri,0.12234647174786761,0.07185849681357853,0.17789698499972206,Stratified PSU percentile bootstrap with survey weights
+clinical_fpg_tyg_minus_fpg,idi,-0.0006158354052532566,-0.0011168448696121636,-0.00012111742831730916,Stratified PSU percentile bootstrap with survey weights

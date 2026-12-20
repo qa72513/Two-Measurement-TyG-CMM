@@ -1,0 +1,11 @@
+{
+  "train_n": 4857,
+  "train_events": 199,
+  "landmark_n": 2330,
+  "landmark_events": 227,
+  "training_window": "CHARLS 2011 zero-disease to observed 2015 CMM",
+  "application_window": "CHARLS 2015 strict zero-disease landmark to 2020 CMM",
+  "complete_case": true,
+  "bootstrap_replicates": 1000,
+  "interpretation": "Temporal transport and exposure updating within CHARLS; not an independent external cohort"
+}

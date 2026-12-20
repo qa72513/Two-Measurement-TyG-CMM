@@ -1,0 +1,27 @@
+{
+  "cohorts": {
+    "CHARLS strict landmark": {
+      "n": 2423,
+      "events": 237,
+      "weighted_descriptives": false
+    },
+    "CHARLS mixed landmark": {
+      "n": 4095,
+      "events": 837,
+      "weighted_descriptives": false
+    },
+    "CHARLS 2011 zero disease": {
+      "n": 5379,
+      "events": 934,
+      "weighted_descriptives": false
+    },
+    "NHANES five cycles": {
+      "n": 11181,
+      "events": 1556,
+      "weighted_descriptives": true
+    }
+  },
+  "continuous": "Mean ± SD; NHANES uses fasting 10-year weights, CHARLS unweighted",
+  "categorical": "Unweighted n and percent for CHARLS; unweighted n and weighted percent for NHANES",
+  "note": "Tables describe valid-outcome analysis sets, not the larger competing-risk risk sets"
+}

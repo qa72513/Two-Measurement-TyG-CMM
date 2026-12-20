@@ -1,0 +1,14 @@
+{
+  "population": "baseline2020",
+  "original_outcome": "cmm_event_2020",
+  "n": 5379,
+  "events": 934,
+  "communities": 400,
+  "repeats": 20,
+  "folds": 10,
+  "imputations": 10,
+  "all_oof_finite": true,
+  "nonconverged_fits": 0,
+  "estimand": "Binary wave-specific CMM prediction; ordinary ROC AUC, not time-dependent AUC",
+  "runtime_seconds": 1374.3245723247528
+}

@@ -1,0 +1,169 @@
+{
+  "reviewer": 3,
+  "scope": "Reader-facing language, figure/table callouts and supplementary cross-references",
+  "change_count": 27,
+  "changes": [
+    {
+      "location": "node-local",
+      "reason": "Add the missing in-text callout for Figure 1",
+      "before": "]. The analysis protocol was fixed before formal model execution. Numerical targets in the early research outline did not guide cohort selection or populate results. Baseline, mixed landmark, and strict landmark samples were nested analysis sets.",
+      "after": "]. The analysis protocol was fixed before formal model execution. Numerical targets in the early research outline did not guide cohort selection or populate results. Baseline, mixed landmark, and strict landmark samples were nested analysis sets. Figure 1 summarizes the study architecture and validation pathway."
+    },
+    {
+      "location": "node-local",
+      "reason": "Add Table 1 and Supplementary Table S1 callouts",
+      "before": "NHANES included 11,181 participants, of whom 1,556 had CMM. The CHARLS mixed binary-outcome set included 4,095 participants and 837 incident cases. The strict prediction set included 2,423 participants and 237 cases across 360 communities. The competing-risk analysis set contained 2,654 participants, 237 CMM events, and 159 deaths. Supporting 2011 sets included 5,726 participants with 233 events through 2015. The 2020 supporting set included 5,379 participants with 934 events. These nested samples addressed different landmarks and eligibility criteria.",
+      "after": "NHANES included 11,181 participants, of whom 1,556 had CMM. The CHARLS mixed binary-outcome set included 4,095 participants and 837 incident cases. The strict prediction set included 2,423 participants and 237 cases across 360 communities. The competing-risk analysis set contained 2,654 participants, 237 CMM events, and 159 deaths. Supporting 2011 sets included 5,726 participants with 233 events through 2015. The 2020 supporting set included 5,379 participants with 934 events. These nested samples addressed different landmarks and eligibility criteria. Table 1 summarizes their characteristics, and Supplementary Table S1 reports variable-level missingness."
+    },
+    {
+      "location": "node-local",
+      "reason": "Add Table 2 callout",
+      "before": "The complete-case social and lifestyle model included 8,582 participants and 1,085 CMM cases. Its OR per standard deviation of TyG was 1.88 (95% CI 1.63–2.17). The Q4-versus-Q1 OR was 3.61 (2.46–5.31). The ordinal OR for higher disease count was 1.53 (1.43–1.64). The restricted cubic spline supported nonlinearity (P=0.004). Across 20 imputations, the pooled continuous-TyG OR was 1.87 (1.69–2.07).",
+      "after": "The complete-case social and lifestyle model included 8,582 participants and 1,085 CMM cases. Its OR per standard deviation of TyG was 1.88 (95% CI 1.63–2.17). The Q4-versus-Q1 OR was 3.61 (2.46–5.31). The ordinal OR for higher disease count was 1.53 (1.43–1.64). The restricted cubic spline supported nonlinearity (P=0.004). Across 20 imputations, the pooled continuous-TyG OR was 1.87 (1.69–2.07). Table 2 presents the primary cross-sectional and longitudinal association estimates."
+    },
+    {
+      "location": "node-local",
+      "reason": "Add Figure 4 and Table 3 callouts",
+      "before": "Fully adjusted discrete-wave models showed positive associations for 0→1 and 0→CMM transitions. Their ORs per standard deviation were 1.17 (95% CI 1.12–1.23) and 1.28 (1.17–1.40). The 0→death OR was 1.14 (1.01–1.28). Among participants with one disease, the 1→CMM OR was 1.15 (1.09–1.22). The 1→death OR was 1.03 (0.91–1.17). The CMM→death OR was 1.26 (1.06–1.49). Associations therefore varied across disease pathways and starting states.",
+      "after": "Fully adjusted discrete-wave models showed positive associations for 0→1 and 0→CMM transitions. Their ORs per standard deviation were 1.17 (95% CI 1.12–1.23) and 1.28 (1.17–1.40). The 0→death OR was 1.14 (1.01–1.28). Among participants with one disease, the 1→CMM OR was 1.15 (1.09–1.22). The 1→death OR was 1.03 (0.91–1.17). The CMM→death OR was 1.26 (1.06–1.49). Figure 4 and Table 3 show that associations varied across disease pathways and starting states."
+    },
+    {
+      "location": "node-local",
+      "reason": "Add Figure 5 callout",
+      "before": "Predicted occupancy expressed these coefficients as absolute state distributions. Model-standardized 2020 CMM occupancy increased from 11.79% in Q1 to 28.45% in Q4. Corresponding disease-free occupancy decreased from 47.67% to 26.54%. Death occupancy varied less across quartiles. The stacked areas show progressive redistribution toward single disease and CMM. These occupancy estimates integrate several transitions under the fitted covariate distribution.",
+      "after": "Predicted occupancy expressed these coefficients as absolute state distributions. Model-standardized 2020 CMM occupancy increased from 11.79% in Q1 to 28.45% in Q4. Corresponding disease-free occupancy decreased from 47.67% to 26.54%. Death occupancy varied less across quartiles. The stacked areas in Figure 5 show progressive redistribution toward single disease and CMM. These occupancy estimates integrate several transitions under the fitted covariate distribution."
+    },
+    {
+      "location": "node-local",
+      "reason": "Add Figure 6 and Table 4 callouts",
+      "before": "In the strict cohort, the fully adjusted cause-specific CMM hazard ratio was 1.36 (95% CI 1.22–1.52). The Fine–Gray subdistribution hazard ratio was also 1.36 (1.22–1.52). The cause-specific death hazard ratio was 1.00 (0.82–1.21). Baseline and mixed populations showed similar agreement between CMM estimands. Upper-bound event-time analyses produced closely related estimates. The heat map shows the consistent CMM association alongside heterogeneous mortality estimates.",
+      "after": "In the strict cohort, the fully adjusted cause-specific CMM hazard ratio was 1.36 (95% CI 1.22–1.52). The Fine–Gray subdistribution hazard ratio was also 1.36 (1.22–1.52). The cause-specific death hazard ratio was 1.00 (0.82–1.21). Baseline and mixed populations showed similar agreement between CMM estimands. Upper-bound event-time analyses produced closely related estimates. The heat map in Figure 6 shows the consistent CMM association alongside heterogeneous mortality estimates. Table 4 provides the corresponding model estimates."
+    },
+    {
+      "location": "node-local",
+      "reason": "Correct an erroneous cross-reference from Table 7 to Supplementary Table S2",
+      "before": "All models used 20 imputations and midpoint interval-approximated event times. Upper-bound and other sensitivity results are in Table 7. Interpretation: CMM estimates were similar across modeling frameworks, while mortality associations varied by population.",
+      "after": "All models used 20 imputations and midpoint interval-approximated event times. Upper-bound event-time sensitivity results are provided in Supplementary Table S2. Interpretation: CMM estimates were similar across modeling frameworks, while mortality associations varied by population."
+    },
+    {
+      "location": "node-local",
+      "reason": "Add Table 5 callout",
+      "before": "Enriched supporting models provided additional context. For 2011→2020, core+FPG and core+TyG yielded AUCs of 0.6730 and 0.6690. Enriched+FPG and enriched+FPG+TyG yielded 0.7156 and 0.7162. The 2011→2015 enriched models yielded 0.7335 and 0.7355. Clinical enrichment accounted for most of the separation across these supporting models. TyG residuals became smaller after FPG and enriched predictors were available.",
+      "after": "Enriched supporting models provided additional context. For 2011→2020, core+FPG and core+TyG yielded AUCs of 0.6730 and 0.6690. Enriched+FPG and enriched+FPG+TyG yielded 0.7156 and 0.7162. The 2011→2015 enriched models yielded 0.7335 and 0.7355. Clinical enrichment accounted for most of the separation across these supporting models. TyG residuals became smaller after FPG and enriched predictors were available. Table 5 summarizes supporting-model performance."
+    },
+    {
+      "location": "node-local",
+      "reason": "Add Figure 7 and Table 6 callouts",
+      "before": "Strict-cohort individual validation produced a mean AUC of 0.6547 for core+FPG. Enriched+FPG increased this value to 0.7374. Remote, current, mean, and joint-pattern models yielded AUCs of 0.7393, 0.7402, 0.7410, and 0.7367. Community-group validation produced the same qualitative ordering with lower absolute values. The dumbbell display separates individual and geographic validation for every representation.",
+      "after": "Strict-cohort individual validation produced a mean AUC of 0.6547 for core+FPG. Enriched+FPG increased this value to 0.7374. Remote, current, mean, and joint-pattern models yielded AUCs of 0.7393, 0.7402, 0.7410, and 0.7367. Community-group validation produced the same qualitative ordering with lower absolute values. The dumbbell display in Figure 7 separates individual and geographic validation for every representation. Table 6 reports the corresponding performance values."
+    },
+    {
+      "location": "node-local",
+      "reason": "Add Figure 8 and Table 7 callouts",
+      "before": "Clinical enrichment produced a paired ΔAUC of 0.0835 (95% CI 0.0501–0.1184). The residual mean-TyG ΔAUC was 0.0034 (−0.0016–0.0080). The joint-pattern residual was −0.0009 (−0.0060–0.0035). Current-minus-remote ΔAUC was 0.0011 (−0.0046–0.0061). Mean TyG had the largest frozen point estimate among repeated-measurement representations. Its community interval remained compatible with a small loss or gain.",
+      "after": "Clinical enrichment produced a paired ΔAUC of 0.0835 (95% CI 0.0501–0.1184). The residual mean-TyG ΔAUC was 0.0034 (−0.0016–0.0080). The joint-pattern residual was −0.0009 (−0.0060–0.0035). Current-minus-remote ΔAUC was 0.0011 (−0.0046–0.0061). Mean TyG had the largest frozen point estimate among repeated-measurement representations. Its community interval remained compatible with a small loss or gain. Figure 8 and Table 7 present the paired increments and complementary reclassification metrics."
+    },
+    {
+      "location": "node-local",
+      "reason": "Add Figure 9 and Table 8 callouts",
+      "before": "Before recalibration, the mean-TyG model had a calibration slope of 0.83 and observed/expected ratio of 1.00. After community cross-fitted recalibration, the slope was 0.97 and the ratio remained 1.00. Ranking and AUC remained unchanged by construction. Five-year individual-validation IPCW AUCs were 0.6569 (0.6181–0.6920) for core+FPG and 0.7404 (0.7045–0.7716) for enriched+FPG. Mean TyG reached 0.7437 (0.7086–0.7743), with residual ΔAUC of 0.0034 (−0.0016–0.0080). No earlier censoring or competing deaths occurred in this binary evaluable set; consequently, the paired IPCW increments coincided with the binary increments.",
+      "after": "Before recalibration, the mean-TyG model had a calibration slope of 0.83 and observed/expected ratio of 1.00. After community cross-fitted recalibration, the slope was 0.97 and the ratio remained 1.00. Ranking and AUC remained unchanged by construction. Five-year individual-validation IPCW AUCs were 0.6569 (0.6181–0.6920) for core+FPG and 0.7404 (0.7045–0.7716) for enriched+FPG. Mean TyG reached 0.7437 (0.7086–0.7743), with residual ΔAUC of 0.0034 (−0.0016–0.0080). No earlier censoring or competing deaths occurred in this binary evaluable set; consequently, the paired IPCW increments coincided with the binary increments. Figure 9 and Table 8 summarize calibration and IPCW performance."
+    },
+    {
+      "location": "node-local",
+      "reason": "Add Figure 10 callout",
+      "before": "Decision curves used frozen mean out-of-fold probabilities across 59 evaluated thresholds. Clinical enrichment shifted net benefit upward across several clinically plausible thresholds. Mean-TyG curves remained close to enriched+FPG across most of the grid. Three mean-TyG thresholds had lower interval bounds above zero. No threshold had an upper bound below zero. The interval ribbon shows the thresholds at which incremental net benefit was supported within this internal analysis.",
+      "after": "Decision curves used frozen mean out-of-fold probabilities across 59 evaluated thresholds. Clinical enrichment shifted net benefit upward across several clinically plausible thresholds. Mean-TyG curves remained close to enriched+FPG across most of the grid. Three mean-TyG thresholds had lower interval bounds above zero. No threshold had an upper bound below zero. The interval ribbon in Figure 10 shows the thresholds at which incremental net benefit was supported within this internal analysis."
+    },
+    {
+      "location": "node-local",
+      "reason": "Add Figure 11 and Table 9 callouts",
+      "before": "Clinical-block ablation identified greater dependence on blood pressure and functional predictors than on individual laboratory blocks. In paired mean-out-of-fold analyses, removing blood pressure and pulse reduced AUC by 0.0379 (community-bootstrap 95% CI 0.0156–0.0609). Removing physical and psychological function reduced AUC by 0.0343 (0.0158–0.0545). The post hoc no-renal candidate had a 0.0034 higher AUC than the frozen model (0.0003–0.0067). This candidate remains exploratory because selection uncertainty was absent from its interval.",
+      "after": "Clinical-block ablation identified greater dependence on blood pressure and functional predictors than on individual laboratory blocks. In paired mean-out-of-fold analyses, removing blood pressure and pulse reduced AUC by 0.0379 (community-bootstrap 95% CI 0.0156–0.0609). Removing physical and psychological function reduced AUC by 0.0343 (0.0158–0.0545). The post hoc no-renal candidate had a 0.0034 higher AUC than the frozen model (0.0003–0.0067). Figure 11 and Table 9 summarize these analyses. This candidate remains exploratory because selection uncertainty was absent from its interval."
+    },
+    {
+      "location": "node-local",
+      "reason": "Add Supplementary Table S3 callout",
+      "before": "At the frozen C=1, median effective degrees of freedom were 37.30 among 38 fitted parameters, including the intercept. This full-data descriptive calculation used 10 imputations and accompanied the ridge sensitivity analysis; it was not a validation performance estimate. The result indicates substantial model flexibility relative to 237 events. Full primary validation nevertheless retained the frozen penalty and all 20 repeats.",
+      "after": "At the frozen C=1, median effective degrees of freedom were 37.30 among 38 fitted parameters, including the intercept. This full-data descriptive calculation used 10 imputations and accompanied the ridge sensitivity analysis; it was not a validation performance estimate. The result indicates substantial model flexibility relative to 237 events. Full primary validation nevertheless retained the frozen penalty and all 20 repeats. Supplementary Table S3 reports the ridge-penalty and effective-degrees-of-freedom results."
+    },
+    {
+      "location": "node-local",
+      "reason": "Add Figure 12 and Table 10 callouts",
+      "before": "Frozen NHANES transport yielded AUCs of 0.8280 for base+FPG and 0.8215 for base+TyG. Clinical+FPG and clinical+TyG yielded 0.8532 and 0.8543. Base TyG-minus-FPG ΔAUC was −0.0064 (−0.0093 to −0.0034). Clinical TyG-minus-FPG ΔAUC was 0.0011 (0.0004–0.0018). The relative performance of TyG and FPG therefore depended on predictor context. Prevalent-disease transport provided higher AUCs than incident strict-cohort prediction.",
+      "after": "Frozen NHANES transport yielded AUCs of 0.8280 for base+FPG and 0.8215 for base+TyG. Clinical+FPG and clinical+TyG yielded 0.8532 and 0.8543. Base TyG-minus-FPG ΔAUC was −0.0064 (−0.0093 to −0.0034). Clinical TyG-minus-FPG ΔAUC was 0.0011 (0.0004–0.0018). The relative performance of TyG and FPG therefore depended on predictor context. Prevalent-disease transport provided higher AUCs than incident strict-cohort prediction. Figure 12 and Table 10 summarize both transport analyses."
+    },
+    {
+      "location": "node-local",
+      "reason": "Use odds ratio rather than the ambiguous term odds",
+      "before": " NHANES included 11,181 participants and 1,556 CMM cases. The adjusted odds ratio per standard deviation of TyG was 1.87 (95% CI 1.69–2.07). CHARLS mixed analyses included 4,095 participants and 837 events. Mean-TyG odds were 1.29 (1.18–1.41). The strict cohort included 2,423 participants and 237 events. During repeated individual cross-validation, mean AUCs were 0.6547 for core clinical variables plus FPG, 0.7374 for enriched clinical variables plus FPG, and 0.7410 after adding mean TyG. The paired clinical-enrichment increment was 0.0835 (0.0501–0.1184), and the residual mean-TyG increment was 0.0034 (−0.0016–0.0080). Five-year individual-validation IPCW AUC for the mean-TyG model was 0.7437 (0.7086–0.7743).",
+      "after": " NHANES included 11,181 participants and 1,556 CMM cases. The adjusted odds ratio per standard deviation of TyG was 1.87 (95% CI 1.69–2.07). CHARLS mixed analyses included 4,095 participants and 837 events. The OR for mean TyG was 1.29 (1.18–1.41). The strict cohort included 2,423 participants and 237 events. During repeated individual cross-validation, mean AUCs were 0.6547 for core clinical variables plus FPG, 0.7374 for enriched clinical variables plus FPG, and 0.7410 after adding mean TyG. The paired clinical-enrichment increment was 0.0835 (0.0501–0.1184), and the residual mean-TyG increment was 0.0034 (−0.0016–0.0080). Five-year individual-validation IPCW AUC for the mean-TyG model was 0.7437 (0.7086–0.7743)."
+    },
+    {
+      "location": "node-local",
+      "reason": "Remove stale figure-version wording",
+      "before": "Both sources are public de-identified studies with original institutional ethical approval and participant consent. This secondary analysis involved no new participant contact or intervention. Statistical analyses used Python with NumPy, pandas, SciPy, scikit-learn, and Matplotlib. V3 figures were redrawn using base R. Random seeds, package versions, convergence logs, missingness audits, and row-level predictions were archived. Statistical tests were two-sided where applicable. Interpretation prioritized effect sizes, paired increments, and interval compatibility over isolated significance labels.",
+      "after": "Both sources are public de-identified studies with original institutional ethical approval and participant consent. This secondary analysis involved no new participant contact or intervention. Statistical analyses used Python with NumPy, pandas, SciPy, scikit-learn, and Matplotlib. Figures were redrawn using base R. Random seeds, package versions, convergence logs, missingness audits, and row-level predictions were archived. Statistical tests were two-sided where applicable. Interpretation prioritized effect sizes, paired increments, and interval compatibility over isolated significance labels."
+    },
+    {
+      "location": "node-local",
+      "reason": "Remove stale plotting-version wording",
+      "before": "The analysis archive separated source-data preparation, cohort construction, model execution, and manuscript generation. Each predictive comparison retained its split identifiers and out-of-fold predictions. Aggregate tables were regenerated from saved model outputs rather than transcribed from exploratory sessions. This procedure supported direct checks of sample sizes, event counts, and confidence intervals. Figure source data were retained as comma-separated files. V3 plotting used these finalized aggregates without refitting clinical models.",
+      "after": "The analysis archive separated source-data preparation, cohort construction, model execution, and manuscript generation. Each predictive comparison retained its split identifiers and out-of-fold predictions. Aggregate tables were regenerated from saved model outputs rather than transcribed from exploratory sessions. This procedure supported direct checks of sample sizes, event counts, and confidence intervals. Figure source data were retained as comma-separated files. R plotting used these finalized aggregates without refitting clinical models."
+    },
+    {
+      "location": "node-local",
+      "reason": "Remove stale version wording from reproducibility text",
+      "before": "Reproducibility checks linked manuscript values to finalized aggregate outputs. Prediction audits retained row-level out-of-fold results for paired comparisons. Community bootstrap summaries used the same frozen probabilities as the corresponding point estimates. Recalibration files were stored separately from discrimination summaries. IPCW files retained their horizon and estimand labels. Figure source files were then used for independent R redraws. This workflow preserved the distinction between observed results, exploratory analyses, and presentation changes introduced for V3.",
+      "after": "Reproducibility checks linked manuscript values to finalized aggregate outputs. Prediction audits retained row-level out-of-fold results for paired comparisons. Community bootstrap summaries used the same frozen probabilities as the corresponding point estimates. Recalibration files were stored separately from discrimination summaries. IPCW files retained their horizon and estimand labels. Figure source files were then used for independent R redraws. This workflow preserved the distinction between observed results, exploratory analyses, and presentation changes."
+    },
+    {
+      "location": "node-local",
+      "reason": "Standardize American English and mathematical spacing",
+      "before": "Favourable directions are ΔAUC/NRI/IDI >0 and ΔBrier <0. Post hoc intervals do not include candidate-selection uncertainty. Interpretation: Clinical enrichment showed a supported AUC gain, whereas residual repeated-TyG contrasts were small and uncertain.",
+      "after": "Favorable directions are ΔAUC/NRI/IDI > 0 and ΔBrier < 0. Post hoc intervals do not include candidate-selection uncertainty. Interpretation: Clinical enrichment showed a supported AUC gain, whereas residual repeated-TyG contrasts were small and uncertain."
+    },
+    {
+      "location": "node-local",
+      "reason": "Standardize American English",
+      "before": "Transition-specific discrete-wave associations per standard deviation higher TyG. (A) Disease-state network. (B) Diverging bars show log(odds ratios), centred at an odds ratio of 1.00, with horizontal 95% confidence-interval whiskers. Interpretation: Associations were strongest for entry into CMM and varied for mortality transitions.",
+      "after": "Transition-specific discrete-wave associations per standard deviation higher TyG. (A) Disease-state network. (B) Diverging bars show log(odds ratios), centered at an odds ratio of 1.00, with horizontal 95% confidence-interval whiskers. Interpretation: Associations were strongest for entry into CMM and varied for mortality transitions."
+    },
+    {
+      "location": "node-local",
+      "reason": "Standardize statistical notation spacing",
+      "before": "Association estimates were reported as odds ratios, cause-specific hazard ratios, or subdistribution hazard ratios according to the fitted model. Continuous exposures were standardized within the relevant analysis population. Confidence intervals were calculated at the 95% level. P values below 0.001 were summarized as P<0.001, while other P values retained three decimal places. General clinical measurements and effect estimates were rounded to two decimal places. AUC, paired AUC increments, Brier scores, and net benefit retained four decimal places to preserve small-scale differences.",
+      "after": "Association estimates were reported as odds ratios, cause-specific hazard ratios, or subdistribution hazard ratios according to the fitted model. Continuous exposures were standardized within the relevant analysis population. Confidence intervals were calculated at the 95% level. P values below 0.001 were summarized as P < 0.001, while other P values retained three decimal places. General clinical measurements and effect estimates were rounded to two decimal places. AUC, paired AUC increments, Brier scores, and net benefit retained four decimal places to preserve small-scale differences."
+    },
+    {
+      "location": "node-local",
+      "reason": "Standardize statistical notation spacing",
+      "before": "The complete-case social and lifestyle model included 8,582 participants and 1,085 CMM cases. Its OR per standard deviation of TyG was 1.88 (95% CI 1.63–2.17). The Q4-versus-Q1 OR was 3.61 (2.46–5.31). The ordinal OR for higher disease count was 1.53 (1.43–1.64). The restricted cubic spline supported nonlinearity (P=0.004). Across 20 imputations, the pooled continuous-TyG OR was 1.87 (1.69–2.07). Table 2 presents the primary cross-sectional and longitudinal association estimates.",
+      "after": "The complete-case social and lifestyle model included 8,582 participants and 1,085 CMM cases. Its OR per standard deviation of TyG was 1.88 (95% CI 1.63–2.17). The Q4-versus-Q1 OR was 3.61 (2.46–5.31). The ordinal OR for higher disease count was 1.53 (1.43–1.64). The restricted cubic spline supported nonlinearity (P = 0.004). Across 20 imputations, the pooled continuous-TyG OR was 1.87 (1.69–2.07). Table 2 presents the primary cross-sectional and longitudinal association estimates."
+    },
+    {
+      "location": "node-local",
+      "reason": "Standardize statistical notation spacing",
+      "before": "In the mixed landmark, the fully adjusted OR for remote TyG was 1.19 (95% CI 1.09–1.30). Current TyG had an OR of 1.31 (1.20–1.44), and mean TyG had an OR of 1.29 (1.18–1.41). Adjusted change had an OR of 1.26 (1.15–1.39). The mean-TyG spline provided little evidence of nonlinearity (P=0.647). Current FPG and log C-reactive protein also remained associated with incident CMM.",
+      "after": "In the mixed landmark, the fully adjusted OR for remote TyG was 1.19 (95% CI 1.09–1.30). Current TyG had an OR of 1.31 (1.20–1.44), and mean TyG had an OR of 1.29 (1.18–1.41). Adjusted change had an OR of 1.26 (1.15–1.39). The mean-TyG spline provided little evidence of nonlinearity (P = 0.647). Current FPG and log C-reactive protein also remained associated with incident CMM."
+    },
+    {
+      "location": "node-local",
+      "reason": "Remove unnecessary jargon from the table title",
+      "before": "Table 1. Characteristics of the realized analytic cohorts",
+      "after": "Table 1. Characteristics of the analytic cohorts"
+    },
+    {
+      "location": "node-local",
+      "reason": "Clarify internal-geographic validation wording",
+      "before": "The study used four connected designs. NHANES supported cross-sectional association analysis. CHARLS supported longitudinal association and disease-state modeling. A strict CHARLS landmark supported binary prediction development and internal-geographic validation. Frozen CHARLS models were subsequently applied to later landmarks and NHANES. Reporting followed STROBE and RECORD [",
+      "after": "The study used four connected designs. NHANES supported cross-sectional association analysis. CHARLS supported longitudinal association and disease-state modeling. A strict CHARLS landmark supported binary prediction development and internal validation with geographic clustering. Frozen CHARLS models were subsequently applied to later landmarks and NHANES. Reporting followed STROBE and RECORD ["
+    },
+    {
+      "location": "0EC05AB4",
+      "reason": "Add the missing Figure 3 callout",
+      "before": "Relative to stable-low participants, the decreasing group had an adjusted OR of 0.99 (0.75–1.32). Increasing and stable-high groups had ORs of 1.37 (1.06–1.76) and 1.57 (1.28–1.93). Observed CMM incidence was 14.35%, 16.03%, 21.44%, and 27.72% across stable-low, decreasing, increasing, and stable-high groups. Participants with persistent or increasing TyG therefore had higher observed disease accumulation.",
+      "after": "Relative to stable-low participants, the decreasing group had an adjusted OR of 0.99 (0.75–1.32). Increasing and stable-high groups had ORs of 1.37 (1.06–1.76) and 1.57 (1.28–1.93). Observed CMM incidence was 14.35%, 16.03%, 21.44%, and 27.72% across stable-low, decreasing, increasing, and stable-high groups. Participants with persistent or increasing TyG therefore had higher observed disease accumulation. Figure 3 displays the observed incidence and adjusted associations for these joint patterns."
+    }
+  ]
+}

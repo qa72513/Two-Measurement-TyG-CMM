@@ -1,0 +1,11 @@
+﻿comparison,metric,repeat_mean,repeat_sd,repeat_min,repeat_q02_5,repeat_q97_5,repeat_max,repeats,interval_note
+enriched_minus_core,continuous_nri,0.4743032956172961,,0.4743032956172961,0.4743032956172961,0.4743032956172961,0.4743032956172961,1,Distribution across repeated CV; not a 95% confidence interval
+enriched_minus_core,delta_auc,0.07275489208272046,,0.07275489208272046,0.07275489208272046,0.07275489208272046,0.07275489208272046,1,Distribution across repeated CV; not a 95% confidence interval
+enriched_minus_core,delta_brier,-0.003850599453323389,,-0.003850599453323389,-0.003850599453323389,-0.003850599453323389,-0.003850599453323389,1,Distribution across repeated CV; not a 95% confidence interval
+enriched_minus_core,idi,0.06754214925165448,,0.06754214925165448,0.06754214925165448,0.06754214925165448,0.06754214925165448,1,Distribution across repeated CV; not a 95% confidence interval
+enriched_minus_core,repeat,1.0,,1.0,1.0,1.0,1.0,1,Distribution across repeated CV; not a 95% confidence interval
+mean_residual,continuous_nri,0.05818770001659973,,0.05818770001659973,0.05818770001659973,0.05818770001659973,0.05818770001659973,1,Distribution across repeated CV; not a 95% confidence interval
+mean_residual,delta_auc,0.0010307248659477963,,0.0010307248659477963,0.0010307248659477963,0.0010307248659477963,0.0010307248659477963,1,Distribution across repeated CV; not a 95% confidence interval
+mean_residual,delta_brier,0.0001064606342683766,,0.0001064606342683766,0.0001064606342683766,0.0001064606342683766,0.0001064606342683766,1,Distribution across repeated CV; not a 95% confidence interval
+mean_residual,idi,0.0007764301399186962,,0.0007764301399186962,0.0007764301399186962,0.0007764301399186962,0.0007764301399186962,1,Distribution across repeated CV; not a 95% confidence interval
+mean_residual,repeat,1.0,,1.0,1.0,1.0,1.0,1,Distribution across repeated CV; not a 95% confidence interval

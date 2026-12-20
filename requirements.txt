@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+statsmodels
+patsy
+openpyxl
+pyarrow
+lxml
+Pillow

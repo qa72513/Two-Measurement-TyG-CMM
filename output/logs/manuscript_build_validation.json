@@ -1,0 +1,13 @@
+{
+  "manuscript": "D:\\KimiData\\kimi\\tasks\\2026-12-19\\09-02-48-2fc01205\\1219\\delivery\\Two_Measurement_TyG_CMM_Manuscript.md",
+  "primary_n": 2423,
+  "primary_events": 237,
+  "nhanes_n": 11181,
+  "nhanes_cmm": 1556,
+  "mean_residual_delta_auc": 0.0033566115016542,
+  "mean_residual_ci": [
+    -0.0015546444911476,
+    0.0080402790256878
+  ],
+  "source_rule": "All reported numerical results read from completed formal outputs; no V5 target values copied"
+}

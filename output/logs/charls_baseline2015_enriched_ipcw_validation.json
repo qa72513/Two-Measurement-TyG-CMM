@@ -1,0 +1,35 @@
+{
+  "source": "charls_baseline2015_enriched_oof.npz",
+  "source_repeats": 20,
+  "n": 5726,
+  "events_binary": 233,
+  "cmm_events_survival": 884,
+  "competing_deaths": 383,
+  "horizons_years": [
+    3.0,
+    4.0
+  ],
+  "horizon_counts": [
+    {
+      "horizon_years": 3.0,
+      "cmm_events_before_horizon": 233,
+      "competing_deaths_before_horizon": 0,
+      "censored_before_horizon": 0,
+      "controls_at_horizon": 5493
+    },
+    {
+      "horizon_years": 4.0,
+      "cmm_events_before_horizon": 233,
+      "competing_deaths_before_horizon": 0,
+      "censored_before_horizon": 0,
+      "controls_at_horizon": 5493
+    }
+  ],
+  "bootstrap": 1000,
+  "communities": 403,
+  "estimand": "Cumulative/dynamic IPCW AUC and Brier for CMM using midpoint interval-approximated times",
+  "control_rule": "Known CMM-free at horizon included; competing death or censoring before horizon receives zero weight; horizon-time non-events included",
+  "censoring": "Left-continuous Kaplan-Meier censoring distribution; re-estimated in each bootstrap replicate",
+  "distinction": "These are time-dependent metrics, unlike the ordinary binary ROC AUC and Brier reported separately",
+  "runtime_seconds": 152.85020112991333
+}

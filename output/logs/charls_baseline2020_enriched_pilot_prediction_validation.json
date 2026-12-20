@@ -1,0 +1,22 @@
+{
+  "population": "2011 zero-disease supporting cohort",
+  "horizon": "2020",
+  "original_outcome": "cmm_event_2020",
+  "n": 5379,
+  "events": 934,
+  "communities": 400,
+  "repeats": 1,
+  "folds": 2,
+  "imputations": 2,
+  "ridge_c": 1.0,
+  "rcs_knots": [
+    7.89772416,
+    8.509186,
+    9.363911
+  ],
+  "all_oof_finite": true,
+  "all_missingness_resolved": true,
+  "nonconverged_fits": 0,
+  "estimand": "Binary wave-specific CMM prediction; ordinary ROC AUC, not time-dependent AUC",
+  "runtime_seconds": 43.981101989746094
+}

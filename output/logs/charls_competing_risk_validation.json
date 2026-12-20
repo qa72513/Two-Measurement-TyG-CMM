@@ -1,0 +1,142 @@
+{
+  "imputations": 20,
+  "all_converged": true,
+  "models": {
+    "baseline": [
+      {
+        "model": "M2",
+        "mode": "cause_cmm",
+        "n": 6411,
+        "events": 934,
+        "all_converged": true
+      },
+      {
+        "model": "M2",
+        "mode": "cause_death",
+        "n": 6411,
+        "events": 650,
+        "all_converged": true
+      },
+      {
+        "model": "M2",
+        "mode": "finegray",
+        "n": 6411,
+        "events": 934,
+        "all_converged": true
+      },
+      {
+        "model": "M3",
+        "mode": "cause_cmm",
+        "n": 6411,
+        "events": 934,
+        "all_converged": true
+      },
+      {
+        "model": "M3",
+        "mode": "cause_death",
+        "n": 6411,
+        "events": 650,
+        "all_converged": true
+      },
+      {
+        "model": "M3",
+        "mode": "finegray",
+        "n": 6411,
+        "events": 934,
+        "all_converged": true
+      }
+    ],
+    "mixed": [
+      {
+        "model": "M2",
+        "mode": "cause_cmm",
+        "n": 4510,
+        "events": 837,
+        "all_converged": true
+      },
+      {
+        "model": "M2",
+        "mode": "cause_death",
+        "n": 4510,
+        "events": 303,
+        "all_converged": true
+      },
+      {
+        "model": "M2",
+        "mode": "finegray",
+        "n": 4510,
+        "events": 837,
+        "all_converged": true
+      },
+      {
+        "model": "M3",
+        "mode": "cause_cmm",
+        "n": 4510,
+        "events": 837,
+        "all_converged": true
+      },
+      {
+        "model": "M3",
+        "mode": "cause_death",
+        "n": 4510,
+        "events": 303,
+        "all_converged": true
+      },
+      {
+        "model": "M3",
+        "mode": "finegray",
+        "n": 4510,
+        "events": 837,
+        "all_converged": true
+      }
+    ],
+    "strict": [
+      {
+        "model": "M2",
+        "mode": "cause_cmm",
+        "n": 2654,
+        "events": 237,
+        "all_converged": true
+      },
+      {
+        "model": "M2",
+        "mode": "cause_death",
+        "n": 2654,
+        "events": 159,
+        "all_converged": true
+      },
+      {
+        "model": "M2",
+        "mode": "finegray",
+        "n": 2654,
+        "events": 237,
+        "all_converged": true
+      },
+      {
+        "model": "M3",
+        "mode": "cause_cmm",
+        "n": 2654,
+        "events": 237,
+        "all_converged": true
+      },
+      {
+        "model": "M3",
+        "mode": "cause_death",
+        "n": 2654,
+        "events": 159,
+        "all_converged": true
+      },
+      {
+        "model": "M3",
+        "mode": "finegray",
+        "n": 2654,
+        "events": 237,
+        "all_converged": true
+      }
+    ]
+  },
+  "time_rule": "Midpoint between last known CMM-free wave and first CMM/death wave; later censoring at last known wave",
+  "finegray_weights": "Kaplan-Meier censoring G; competing deaths retained with G(t)/G(T_i)",
+  "variance": "Community-cluster robust within imputation, Rubin pooled; censoring-estimate variability not separately propagated",
+  "caution": "Wave-based interval approximation, not exact event dates"
+}

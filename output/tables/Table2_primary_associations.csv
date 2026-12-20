@@ -1,0 +1,26 @@
+﻿dataset,population,model,exposure,term,analysis_set,n,events,effect_95ci,p_value,p_value_formatted
+NHANES,Five-cycle cross-sectional,M2_social_lifestyle_primary,tyg_z,tyg_z,Complete case,8582,1085,1.880 (1.626–2.173),5.492906989811195e-13,<0.001
+NHANES,Five-cycle cross-sectional,M2_TyG_weighted_quartiles,tyg_quartile_Q2,tyg_quartile_Q2,Complete case,8582,1085,1.198 (0.815–1.760),0.3542424588215535,0.354
+NHANES,Five-cycle cross-sectional,M2_TyG_weighted_quartiles,tyg_quartile_Q3,tyg_quartile_Q3,Complete case,8582,1085,1.532 (0.988–2.376),0.0564766169774244,0.056
+NHANES,Five-cycle cross-sectional,M2_TyG_weighted_quartiles,tyg_quartile_Q4,tyg_quartile_Q4,Complete case,8582,1085,3.611 (2.455–5.311),4.191777329354918e-09,<0.001
+NHANES,Five-cycle cross-sectional,M2_MICE_20,TyG_per_SD,tyg_z,20 multiple imputations,11181,1556,1.868 (1.686–2.069),1.3823649471277253e-19,<0.001
+CHARLS,mixed_landmark_2015_2020,M3_plus_lifestyle_anthropometry,TyG_2011_per_SD,z_tyg_2011,20 multiple imputations,4095,837,1.189 (1.091–1.297),8.158403029277534e-05,<0.001
+CHARLS,mixed_landmark_2015_2020,M3_plus_lifestyle_anthropometry,TyG_2015_per_SD,z_tyg_2015,20 multiple imputations,4095,837,1.314 (1.203–1.435),1.358798938434933e-09,<0.001
+CHARLS,mixed_landmark_2015_2020,M3_plus_lifestyle_anthropometry,TyG_mean_per_SD,z_tyg_mean,20 multiple imputations,4095,837,1.287 (1.178–1.407),2.5906956393954525e-08,<0.001
+CHARLS,mixed_landmark_2015_2020,M3_plus_lifestyle_anthropometry,FPG_2015_per_SD,z_bl_glu,20 multiple imputations,4095,837,1.296 (1.189–1.411),3.0979309270696917e-09,<0.001
+CHARLS,mixed_landmark_2015_2020,M3_plus_lifestyle_anthropometry,log_CRP_per_SD,z_logcrp,20 multiple imputations,4095,837,1.147 (1.049–1.254),0.0025096744067687,0.003
+CHARLS,mixed_landmark_2015_2020,M3_plus_lifestyle_anthropometry,TyG_change_per_SD_adjusted_for_2011,z_tyg_change,20 multiple imputations,4095,837,1.263 (1.145–1.393),3.0969433059009028e-06,<0.001
+CHARLS,mixed_landmark_2015_2020,M3_plus_lifestyle_anthropometry,TyG_change_per_SD_adjusted_for_2011,z_tyg_2011,20 multiple imputations,4095,837,1.362 (1.228–1.511),5.314574189596216e-09,<0.001
+CHARLS,mixed_landmark_2015_2020,M3_plus_lifestyle_anthropometry,TyG_joint_trajectory,trajectory_code_1,20 multiple imputations,4095,837,0.991 (0.745–1.317),0.9499560641536564,0.950
+CHARLS,mixed_landmark_2015_2020,M3_plus_lifestyle_anthropometry,TyG_joint_trajectory,trajectory_code_2,20 multiple imputations,4095,837,1.367 (1.063–1.759),0.0149663621852959,0.015
+CHARLS,mixed_landmark_2015_2020,M3_plus_lifestyle_anthropometry,TyG_joint_trajectory,trajectory_code_3,20 multiple imputations,4095,837,1.568 (1.275–1.927),1.9794950136815624e-05,<0.001
+CHARLS,mixed_landmark_2015_2020,M3_plus_lifestyle_anthropometry,TyG_mean_RCS_3knots,z_tyg_mean,20 multiple imputations,4095,837,1.351 (1.075–1.698),0.0099890607016329,0.010
+CHARLS,baseline_zero_2011_to_2015,M3_plus_lifestyle_anthropometry,cmm_event_2015_TyG_2011_per_SD,z_tyg_2011,20 multiple imputations,5726,233,1.451 (1.292–1.630),3.566951961950836e-10,<0.001
+CHARLS,baseline_zero_2011_to_2015,M3_plus_lifestyle_anthropometry,cmm_event_2015_log_TG_2011_per_SD,z_logtg_2011,20 multiple imputations,5726,233,1.320 (1.167–1.492),9.789657088960644e-06,<0.001
+CHARLS,baseline_zero_2011_to_2015,M3_plus_lifestyle_anthropometry,cmm_event_2015_log_FPG_2011_per_SD,z_logfpg_2011,20 multiple imputations,5726,233,1.456 (1.319–1.608),9.649482294757399e-14,<0.001
+CHARLS,baseline_zero_2011_to_2018,M3_plus_lifestyle_anthropometry,cmm_event_2018_TyG_2011_per_SD,z_tyg_2011,20 multiple imputations,5441,642,1.336 (1.227–1.454),2.5360647251564768e-11,<0.001
+CHARLS,baseline_zero_2011_to_2018,M3_plus_lifestyle_anthropometry,cmm_event_2018_log_TG_2011_per_SD,z_logtg_2011,20 multiple imputations,5441,642,1.234 (1.133–1.345),1.463945150222155e-06,<0.001
+CHARLS,baseline_zero_2011_to_2018,M3_plus_lifestyle_anthropometry,cmm_event_2018_log_FPG_2011_per_SD,z_logfpg_2011,20 multiple imputations,5441,642,1.385 (1.277–1.502),4.059366728384021e-15,<0.001
+CHARLS,baseline_zero_2011_to_2020,M3_plus_lifestyle_anthropometry,cmm_event_2020_TyG_2011_per_SD,z_tyg_2011,20 multiple imputations,5379,934,1.313 (1.218–1.415),1.041074538788224e-12,<0.001
+CHARLS,baseline_zero_2011_to_2020,M3_plus_lifestyle_anthropometry,cmm_event_2020_log_TG_2011_per_SD,z_logtg_2011,20 multiple imputations,5379,934,1.210 (1.123–1.304),6.445232158219778e-07,<0.001
+CHARLS,baseline_zero_2011_to_2020,M3_plus_lifestyle_anthropometry,cmm_event_2020_log_FPG_2011_per_SD,z_logfpg_2011,20 multiple imputations,5379,934,1.392 (1.295–1.496),2.534320896514619e-19,<0.001

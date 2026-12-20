@@ -1,0 +1,11 @@
+{
+  "unique_id": true,
+  "all_id_12_digits": true,
+  "all_fasting_2011": true,
+  "all_fasting_2015": true,
+  "all_age_at_least_45": true,
+  "all_four_diseases_absent_2011": true,
+  "all_four_diseases_absent_2015": true,
+  "all_tyg_finite": true,
+  "all_checks_passed": true
+}

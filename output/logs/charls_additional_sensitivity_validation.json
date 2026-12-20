@@ -1,0 +1,98 @@
+{
+  "imputations": 20,
+  "all_converged": true,
+  "models": [
+    {
+      "population": "baseline",
+      "variant": "exclude_cancer",
+      "mode": "cause_cmm",
+      "n": 6355,
+      "cmm": 929,
+      "death": 639,
+      "all_converged": true
+    },
+    {
+      "population": "baseline",
+      "variant": "exclude_cancer",
+      "mode": "finegray",
+      "n": 6355,
+      "cmm": 929,
+      "death": 639,
+      "all_converged": true
+    },
+    {
+      "population": "baseline",
+      "variant": "exclude_first_interval_events",
+      "mode": "cause_cmm",
+      "n": 6342,
+      "cmm": 865,
+      "death": 650,
+      "all_converged": true
+    },
+    {
+      "population": "baseline",
+      "variant": "exclude_first_interval_events",
+      "mode": "finegray",
+      "n": 6342,
+      "cmm": 865,
+      "death": 650,
+      "all_converged": true
+    },
+    {
+      "population": "baseline",
+      "variant": "winsorize_tyg_1_99",
+      "mode": "cause_cmm",
+      "n": 6411,
+      "cmm": 934,
+      "death": 650,
+      "all_converged": true
+    },
+    {
+      "population": "baseline",
+      "variant": "winsorize_tyg_1_99",
+      "mode": "finegray",
+      "n": 6411,
+      "cmm": 934,
+      "death": 650,
+      "all_converged": true
+    },
+    {
+      "population": "baseline",
+      "variant": "laboratory_medication_enhanced_exclusion",
+      "mode": "cause_cmm",
+      "n": 4718,
+      "cmm": 533,
+      "death": 401,
+      "all_converged": true
+    },
+    {
+      "population": "baseline",
+      "variant": "laboratory_medication_enhanced_exclusion",
+      "mode": "finegray",
+      "n": 4718,
+      "cmm": 533,
+      "death": 401,
+      "all_converged": true
+    },
+    {
+      "population": "strict",
+      "variant": "laboratory_medication_enhanced_exclusion",
+      "mode": "cause_cmm",
+      "n": 1904,
+      "cmm": 113,
+      "death": 96,
+      "all_converged": true
+    },
+    {
+      "population": "strict",
+      "variant": "laboratory_medication_enhanced_exclusion",
+      "mode": "finegray",
+      "n": 1904,
+      "cmm": 113,
+      "death": 96,
+      "all_converged": true
+    }
+  ],
+  "enhanced_rule": "Among self-reported disease-free cohorts, additionally exclude FPG>=126, HbA1c>=6.5, mean SBP>=140, mean DBP>=90, or relevant medication; outcomes remain the prespecified incident CMM",
+  "early_event_rule": "Exclude first observed interval events, not exact 12-month events"
+}

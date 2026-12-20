@@ -1,0 +1,22 @@
+{
+  "completed_supporting_cohorts": [
+    "baseline2015",
+    "mixed",
+    "baseline2020"
+  ],
+  "figures": [
+    "Figure6_supporting_prediction_auc.png",
+    "Figure7_supporting_ipcw_increments.png",
+    "Figure8_supporting_calibration.png",
+    "Figure9_supporting_decision_curves.png",
+    "Figure10_temporal_transport.png",
+    "Figure11_CHARLS_to_NHANES_transport.png"
+  ],
+  "tables": [
+    "Table5_supporting_binary_prediction.csv",
+    "Table5_supporting_binary_increments.csv",
+    "Table5_supporting_time_dependent_ipcw.csv"
+  ],
+  "source": "Verified 20-repeat outputs only; no pilot or V5 target values",
+  "ipcw_caution": "Binary evaluable sets contain no competing deaths or losses before each evaluation horizon; IPCW may coincide with ordinary mean-OOF estimates"
+}

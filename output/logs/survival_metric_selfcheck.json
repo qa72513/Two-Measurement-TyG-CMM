@@ -1,0 +1,11 @@
+{
+  "synthetic_auc": 1.0,
+  "synthetic_brier": 0.09000000000000001,
+  "left_continuous_g": [
+    0.5,
+    1.0,
+    1.0,
+    0.5
+  ],
+  "passed": true
+}

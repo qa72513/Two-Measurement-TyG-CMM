@@ -1,0 +1,2 @@
+﻿model,term,beta,se,or,ci_low,ci_high,p_value,n,events,design_df,imputations,all_converged,variance_method
+M2_MICE_20,tyg_z,0.6246297171457311,0.05140071639001816,1.8675543060478552,1.6858633638832707,2.068826668137607,1.3823649471277253e-19,11181,1556,77,20,True,Survey Taylor within-imputation covariance plus Rubin between-imputation variance

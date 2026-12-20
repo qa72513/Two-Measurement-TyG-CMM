@@ -1,0 +1,14 @@
+{
+  "ordinal_n": 8544,
+  "ordinal_converged": true,
+  "ordinal_message": "Optimization terminated successfully.",
+  "ordinal_tyg_or": 1.5314145917721058,
+  "ordinal_thresholds": [
+    5.834106838414306,
+    8.052118945715542,
+    10.203909639157473,
+    12.234919243849678
+  ],
+  "all_sensitivity_models_converged": true,
+  "enhanced_cmm_n": 2238
+}

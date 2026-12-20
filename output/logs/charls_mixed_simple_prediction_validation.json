@@ -1,0 +1,14 @@
+{
+  "population": "mixed",
+  "original_outcome": "cmm_event_5y",
+  "n": 4095,
+  "events": 837,
+  "communities": 382,
+  "repeats": 20,
+  "folds": 10,
+  "imputations": 10,
+  "all_oof_finite": true,
+  "nonconverged_fits": 0,
+  "estimand": "Binary wave-specific CMM prediction; ordinary ROC AUC, not time-dependent AUC",
+  "runtime_seconds": 1677.8967747688293
+}

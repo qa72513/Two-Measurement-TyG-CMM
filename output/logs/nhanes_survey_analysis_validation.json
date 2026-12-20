@@ -1,0 +1,17 @@
+{
+  "primary_definition": "Self-reported DIQ010/BPQ020/MCQ160C/MCQ160F; >=2 of 4 diseases",
+  "primary_model": "M2_social_lifestyle_primary",
+  "primary_n": 8582,
+  "primary_events": 1085,
+  "primary_or_per_weighted_sd_tyg": 1.87966814753803,
+  "q4_vs_q1_or": 3.6107212558519244,
+  "rcs_knots": [
+    7.802099834381554,
+    8.557951183888406,
+    9.417397508656245
+  ],
+  "rcs_nonlinear_wald_chi2_1df": 8.323170789213501,
+  "rcs_nonlinear_p": 0.003914253431310801,
+  "all_models_converged": true,
+  "note": "These are protocol-based de novo results; V5 target values are not used in fitting or model selection."
+}

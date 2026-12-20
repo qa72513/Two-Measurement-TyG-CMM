@@ -1,0 +1,421 @@
+{
+  "reviewer": 1,
+  "scope": "Full-text numerical, citation and reference audit",
+  "change_count": 69,
+  "changes": [
+    {
+      "location": "Table 2/tyg_z/tyg_z/P",
+      "before": "<0.00",
+      "after": "<0.001",
+      "source": "Table2_primary_associations.csv"
+    },
+    {
+      "location": "Table 2/tyg_quartile_Q2/tyg_quartile_Q2/effect",
+      "before": "1.20 (0.81–1.76)",
+      "after": "1.20 (0.82–1.76)",
+      "source": "Table2_primary_associations.csv"
+    },
+    {
+      "location": "Table 2/tyg_quartile_Q2/tyg_quartile_Q2/P",
+      "before": "0.35",
+      "after": "0.354",
+      "source": "Table2_primary_associations.csv"
+    },
+    {
+      "location": "Table 2/tyg_quartile_Q3/tyg_quartile_Q3/P",
+      "before": "0.06",
+      "after": "0.056",
+      "source": "Table2_primary_associations.csv"
+    },
+    {
+      "location": "Table 2/tyg_quartile_Q4/tyg_quartile_Q4/P",
+      "before": "<0.00",
+      "after": "<0.001",
+      "source": "Table2_primary_associations.csv"
+    },
+    {
+      "location": "Table 2/TyG_per_SD/tyg_z/P",
+      "before": "<0.00",
+      "after": "<0.001",
+      "source": "Table2_primary_associations.csv"
+    },
+    {
+      "location": "Table 2/TyG_2011_per_SD/z_tyg_2011/P",
+      "before": "<0.00",
+      "after": "<0.001",
+      "source": "Table2_primary_associations.csv"
+    },
+    {
+      "location": "Table 2/TyG_2015_per_SD/z_tyg_2015/P",
+      "before": "<0.00",
+      "after": "<0.001",
+      "source": "Table2_primary_associations.csv"
+    },
+    {
+      "location": "Table 2/TyG_mean_per_SD/z_tyg_mean/P",
+      "before": "<0.00",
+      "after": "<0.001",
+      "source": "Table2_primary_associations.csv"
+    },
+    {
+      "location": "Table 2/FPG_2015_per_SD/z_bl_glu/P",
+      "before": "<0.00",
+      "after": "<0.001",
+      "source": "Table2_primary_associations.csv"
+    },
+    {
+      "location": "Table 2/log_CRP_per_SD/z_logcrp/P",
+      "before": "0.00",
+      "after": "0.003",
+      "source": "Table2_primary_associations.csv"
+    },
+    {
+      "location": "Table 2/TyG_change_per_SD_adjusted_for_2011/z_tyg_change/P",
+      "before": "<0.00",
+      "after": "<0.001",
+      "source": "Table2_primary_associations.csv"
+    },
+    {
+      "location": "Table 2/TyG_change_per_SD_adjusted_for_2011/z_tyg_2011/P",
+      "before": "<0.00",
+      "after": "<0.001",
+      "source": "Table2_primary_associations.csv"
+    },
+    {
+      "location": "Table 2/TyG_joint_trajectory/trajectory_code_1/effect",
+      "before": "0.99 (0.74–1.32)",
+      "after": "0.99 (0.75–1.32)",
+      "source": "Table2_primary_associations.csv"
+    },
+    {
+      "location": "Table 2/TyG_joint_trajectory/trajectory_code_1/P",
+      "before": "0.95",
+      "after": "0.950",
+      "source": "Table2_primary_associations.csv"
+    },
+    {
+      "location": "Table 2/TyG_joint_trajectory/trajectory_code_2/P",
+      "before": "0.01",
+      "after": "0.015",
+      "source": "Table2_primary_associations.csv"
+    },
+    {
+      "location": "Table 2/TyG_joint_trajectory/trajectory_code_3/effect",
+      "before": "1.57 (1.27–1.93)",
+      "after": "1.57 (1.28–1.93)",
+      "source": "Table2_primary_associations.csv"
+    },
+    {
+      "location": "Table 2/TyG_joint_trajectory/trajectory_code_3/P",
+      "before": "<0.00",
+      "after": "<0.001",
+      "source": "Table2_primary_associations.csv"
+    },
+    {
+      "location": "Table 2/TyG_mean_RCS_3knots/z_tyg_mean/effect",
+      "before": "1.35 (1.07–1.70)",
+      "after": "1.35 (1.08–1.70)",
+      "source": "Table2_primary_associations.csv"
+    },
+    {
+      "location": "Table 2/TyG_mean_RCS_3knots/z_tyg_mean/P",
+      "before": "0.01",
+      "after": "0.010",
+      "source": "Table2_primary_associations.csv"
+    },
+    {
+      "location": "Table 2/cmm_event_2015_TyG_2011_per_SD/z_tyg_2011/P",
+      "before": "<0.00",
+      "after": "<0.001",
+      "source": "Table2_primary_associations.csv"
+    },
+    {
+      "location": "Table 2/cmm_event_2015_log_TG_2011_per_SD/z_logtg_2011/P",
+      "before": "<0.00",
+      "after": "<0.001",
+      "source": "Table2_primary_associations.csv"
+    },
+    {
+      "location": "Table 2/cmm_event_2015_log_FPG_2011_per_SD/z_logfpg_2011/P",
+      "before": "<0.00",
+      "after": "<0.001",
+      "source": "Table2_primary_associations.csv"
+    },
+    {
+      "location": "Table 2/cmm_event_2018_TyG_2011_per_SD/z_tyg_2011/P",
+      "before": "<0.00",
+      "after": "<0.001",
+      "source": "Table2_primary_associations.csv"
+    },
+    {
+      "location": "Table 2/cmm_event_2018_log_TG_2011_per_SD/z_logtg_2011/effect",
+      "before": "1.23 (1.13–1.34)",
+      "after": "1.23 (1.13–1.35)",
+      "source": "Table2_primary_associations.csv"
+    },
+    {
+      "location": "Table 2/cmm_event_2018_log_TG_2011_per_SD/z_logtg_2011/P",
+      "before": "<0.00",
+      "after": "<0.001",
+      "source": "Table2_primary_associations.csv"
+    },
+    {
+      "location": "Table 2/cmm_event_2018_log_FPG_2011_per_SD/z_logfpg_2011/P",
+      "before": "<0.00",
+      "after": "<0.001",
+      "source": "Table2_primary_associations.csv"
+    },
+    {
+      "location": "Table 2/cmm_event_2020_TyG_2011_per_SD/z_tyg_2011/P",
+      "before": "<0.00",
+      "after": "<0.001",
+      "source": "Table2_primary_associations.csv"
+    },
+    {
+      "location": "Table 2/cmm_event_2020_log_TG_2011_per_SD/z_logtg_2011/P",
+      "before": "<0.00",
+      "after": "<0.001",
+      "source": "Table2_primary_associations.csv"
+    },
+    {
+      "location": "Table 2/cmm_event_2020_log_FPG_2011_per_SD/z_logfpg_2011/effect",
+      "before": "1.39 (1.29–1.50)",
+      "after": "1.39 (1.30–1.50)",
+      "source": "Table2_primary_associations.csv"
+    },
+    {
+      "location": "Table 2/cmm_event_2020_log_FPG_2011_per_SD/z_logfpg_2011/P",
+      "before": "<0.00",
+      "after": "<0.001",
+      "source": "Table2_primary_associations.csv"
+    },
+    {
+      "location": "Table 3/0_to_1/effect",
+      "before": "1.18 (1.12–1.23)",
+      "after": "1.17 (1.12–1.23)",
+      "source": "Table3_multistate_transitions.csv"
+    },
+    {
+      "location": "Table 3/0_to_1/P",
+      "before": "<0.00",
+      "after": "<0.001",
+      "source": "Table3_multistate_transitions.csv"
+    },
+    {
+      "location": "Table 3/0_to_CMM/P",
+      "before": "<0.00",
+      "after": "<0.001",
+      "source": "Table3_multistate_transitions.csv"
+    },
+    {
+      "location": "Table 3/0_to_Death/effect",
+      "before": "1.14 (1.01–1.27)",
+      "after": "1.14 (1.01–1.28)",
+      "source": "Table3_multistate_transitions.csv"
+    },
+    {
+      "location": "Table 3/0_to_Death/P",
+      "before": "0.03",
+      "after": "0.031",
+      "source": "Table3_multistate_transitions.csv"
+    },
+    {
+      "location": "Table 3/1_to_CMM/effect",
+      "before": "1.15 (1.08–1.22)",
+      "after": "1.15 (1.09–1.22)",
+      "source": "Table3_multistate_transitions.csv"
+    },
+    {
+      "location": "Table 3/1_to_CMM/P",
+      "before": "<0.00",
+      "after": "<0.001",
+      "source": "Table3_multistate_transitions.csv"
+    },
+    {
+      "location": "Table 3/1_to_Death/P",
+      "before": "0.59",
+      "after": "0.591",
+      "source": "Table3_multistate_transitions.csv"
+    },
+    {
+      "location": "Table 3/CMM_to_Death/effect",
+      "before": "1.26 (1.06–1.50)",
+      "after": "1.26 (1.06–1.49)",
+      "source": "Table3_multistate_transitions.csv"
+    },
+    {
+      "location": "Table 3/CMM_to_Death/P",
+      "before": "0.01",
+      "after": "0.007",
+      "source": "Table3_multistate_transitions.csv"
+    },
+    {
+      "location": "Table 4/baseline/cause_cmm_tyg_2011/P",
+      "before": "<0.00",
+      "after": "<0.001",
+      "source": "Table4_competing_risks_and_sensitivity.csv"
+    },
+    {
+      "location": "Table 4/baseline/cause_death_tyg_2011/P",
+      "before": "0.10",
+      "after": "0.098",
+      "source": "Table4_competing_risks_and_sensitivity.csv"
+    },
+    {
+      "location": "Table 4/baseline/finegray_tyg_2011/P",
+      "before": "<0.00",
+      "after": "<0.001",
+      "source": "Table4_competing_risks_and_sensitivity.csv"
+    },
+    {
+      "location": "Table 4/mixed/cause_cmm_tyg_mean/P",
+      "before": "<0.00",
+      "after": "<0.001",
+      "source": "Table4_competing_risks_and_sensitivity.csv"
+    },
+    {
+      "location": "Table 4/mixed/cause_death_tyg_mean/P",
+      "before": "0.48",
+      "after": "0.484",
+      "source": "Table4_competing_risks_and_sensitivity.csv"
+    },
+    {
+      "location": "Table 4/mixed/finegray_tyg_mean/P",
+      "before": "<0.00",
+      "after": "<0.001",
+      "source": "Table4_competing_risks_and_sensitivity.csv"
+    },
+    {
+      "location": "Table 4/strict/cause_cmm_tyg_mean/P",
+      "before": "<0.00",
+      "after": "<0.001",
+      "source": "Table4_competing_risks_and_sensitivity.csv"
+    },
+    {
+      "location": "Table 4/strict/cause_death_tyg_mean/P",
+      "before": "0.97",
+      "after": "0.972",
+      "source": "Table4_competing_risks_and_sensitivity.csv"
+    },
+    {
+      "location": "Table 4/strict/finegray_tyg_mean/P",
+      "before": "<0.00",
+      "after": "<0.001",
+      "source": "Table4_competing_risks_and_sensitivity.csv"
+    },
+    {
+      "location": "Results 3.4/transition estimates",
+      "before": "Fully adjusted discrete-wave models showed positive associations for 0→1 and 0→CMM transitions. Their ORs per standard deviation were 1.18 (95% CI 1.12–1.23) and 1.28 (1.17–1.40). The 0→death OR was 1.14 (1.01–1.28). Among participants with one disease, the 1→CMM OR was 1.15 (1.09–1.22). The 1→death OR was 1.04 (0.91–1.17). The CMM→death OR was 1.26 (1.06–1.50). Associations therefore varied across disease pathways and starting states.",
+      "after": "Fully adjusted discrete-wave models showed positive associations for 0→1 and 0→CMM transitions. Their ORs per standard deviation were 1.17 (95% CI 1.12–1.23) and 1.28 (1.17–1.40). The 0→death OR was 1.14 (1.01–1.28). Among participants with one disease, the 1→CMM OR was 1.15 (1.09–1.22). The 1→death OR was 1.03 (0.91–1.17). The CMM→death OR was 1.26 (1.06–1.49). Associations therefore varied across disease pathways and starting states.",
+      "source": "Table3_multistate_transitions.csv"
+    },
+    {
+      "location": "Reference punctuation",
+      "before": "Di Angelantonio Emanuele, Kaptoge Stephen, Wormser David, Willeit Peter, Butterworth Adam S., Bansal Narinder, et al.. Association of Cardiometabolic Multimorbidity With Mortality. JAMA. 2015;314(1):52. doi:10.1001/jama.2015.7008.",
+      "after": "Di Angelantonio Emanuele, Kaptoge Stephen, Wormser David, Willeit Peter, Butterworth Adam S., Bansal Narinder, et al. Association of Cardiometabolic Multimorbidity With Mortality. JAMA. 2015;314(1):52. doi:10.1001/jama.2015.7008.",
+      "source": "Editorial punctuation check"
+    },
+    {
+      "location": "Reference punctuation",
+      "before": "Singh-Manoux Archana, Fayosse Aurore, Sabia Séverine, Tabak Adam, Shipley Martin, Dugravot Aline, et al.. Clinical, socioeconomic, and behavioural factors at age 50 years and risk of cardiometabolic multimorbidity and mortality: A cohort study. PLoS Med. 2018;15(5):e1002571. doi:10.1371/journal.pmed.1002571.",
+      "after": "Singh-Manoux Archana, Fayosse Aurore, Sabia Séverine, Tabak Adam, Shipley Martin, Dugravot Aline, et al. Clinical, socioeconomic, and behavioural factors at age 50 years and risk of cardiometabolic multimorbidity and mortality: A cohort study. PLoS Med. 2018;15(5):e1002571. doi:10.1371/journal.pmed.1002571.",
+      "source": "Editorial punctuation check"
+    },
+    {
+      "location": "Reference punctuation",
+      "before": "Guerrero-Romero Fernando, Villalobos-Molina Rafael, Jiménez-Flores J. Rafael, Simental-Mendia Luis E., Méndez-Cruz René, Murguía-Romero Miguel, et al.. Fasting Triglycerides and Glucose Index as a Diagnostic Test for Insulin Resistance in Young Adults. Archives of Medical Research. 2016;47(5):382-387. doi:10.1016/j.arcmed.2016.08.012.",
+      "after": "Guerrero-Romero Fernando, Villalobos-Molina Rafael, Jiménez-Flores J. Rafael, Simental-Mendia Luis E., Méndez-Cruz René, Murguía-Romero Miguel, et al. Fasting Triglycerides and Glucose Index as a Diagnostic Test for Insulin Resistance in Young Adults. Archives of Medical Research. 2016;47(5):382-387. doi:10.1016/j.arcmed.2016.08.012.",
+      "source": "Editorial punctuation check"
+    },
+    {
+      "location": "Reference punctuation",
+      "before": "Lin Yiming, Tao Juan, Wang Haogeng, Guan Hui, Liu Xuhua, Dong Xueyan, et al.. The association of C-reactive protein–triglyceride–glucose index with cardiometabolic multimorbidity in middle-aged and older adults: evidence from two cohort studies. Cardiovasc Diabetol. 2026;25(1):90. doi:10.1186/s12933-026-03109-z.",
+      "after": "Lin Yiming, Tao Juan, Wang Haogeng, Guan Hui, Liu Xuhua, Dong Xueyan, et al. The association of C-reactive protein–triglyceride–glucose index with cardiometabolic multimorbidity in middle-aged and older adults: evidence from two cohort studies. Cardiovasc Diabetol. 2026;25(1):90. doi:10.1186/s12933-026-03109-z.",
+      "source": "Editorial punctuation check"
+    },
+    {
+      "location": "Reference punctuation",
+      "before": "Ruan Xianlin, Ling Yihang, Chen Jinming, Xiang Yulong, Ruan Huangtao, Zhang Weipeng, et al.. Joint effects of triglyceride glucose index and its obesity-related derivatives with estimated glucose disposal rate on cardiometabolic multimorbidity in middle-aged and older Chinese adults: a nationwide cohort study. Cardiovasc Diabetol. 2025;24(1):382. doi:10.1186/s12933-025-02939-7.",
+      "after": "Ruan Xianlin, Ling Yihang, Chen Jinming, Xiang Yulong, Ruan Huangtao, Zhang Weipeng, et al. Joint effects of triglyceride glucose index and its obesity-related derivatives with estimated glucose disposal rate on cardiometabolic multimorbidity in middle-aged and older Chinese adults: a nationwide cohort study. Cardiovasc Diabetol. 2025;24(1):382. doi:10.1186/s12933-025-02939-7.",
+      "source": "Editorial punctuation check"
+    },
+    {
+      "location": "Reference punctuation",
+      "before": "Xu Xinghao, Huang Rihua, Lin Yifen, Guo Yue, Xiong Zhenyu, Zhong Xiangbin, et al.. High triglyceride-glucose index in young adulthood is associated with incident cardiovascular disease and mortality in later life: insight from the CARDIA study. Cardiovasc Diabetol. 2022;21(1):155. doi:10.1186/s12933-022-01593-7.",
+      "after": "Xu Xinghao, Huang Rihua, Lin Yifen, Guo Yue, Xiong Zhenyu, Zhong Xiangbin, et al. High triglyceride-glucose index in young adulthood is associated with incident cardiovascular disease and mortality in later life: insight from the CARDIA study. Cardiovasc Diabetol. 2022;21(1):155. doi:10.1186/s12933-022-01593-7.",
+      "source": "Editorial punctuation check"
+    },
+    {
+      "location": "Reference punctuation",
+      "before": "Benchimol Eric I., Smeeth Liam, Guttmann Astrid, Harron Katie, Moher David, Petersen Irene, et al.. The REporting of studies Conducted using Observational Routinely-collected health Data (RECORD) Statement. PLoS Med. 2015;12(10):e1001885. doi:10.1371/journal.pmed.1001885.",
+      "after": "Benchimol Eric I., Smeeth Liam, Guttmann Astrid, Harron Katie, Moher David, Petersen Irene, et al. The REporting of studies Conducted using Observational Routinely-collected health Data (RECORD) Statement. PLoS Med. 2015;12(10):e1001885. doi:10.1371/journal.pmed.1001885.",
+      "source": "Editorial punctuation check"
+    },
+    {
+      "location": "Reference punctuation",
+      "before": "Collins Gary S, Moons Karel G M, Dhiman Paula, Riley Richard D, Beam Andrew L, Van Calster Ben, et al.. TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods. BMJ. 2024;385:e078378. doi:10.1136/bmj-2023-078378.",
+      "after": "Collins Gary S, Moons Karel G M, Dhiman Paula, Riley Richard D, Beam Andrew L, Van Calster Ben, et al. TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods. BMJ. 2024;385:e078378. doi:10.1136/bmj-2023-078378.",
+      "source": "Editorial punctuation check"
+    },
+    {
+      "location": "Reference punctuation",
+      "before": "Inker Lesley A., Eneanya Nwamaka D., Coresh Josef, Tighiouart Hocine, Wang Dan, Sang Yingying, et al.. New Creatinine- and Cystatin C–Based Equations to Estimate GFR without Race. N Engl J Med. 2021;385(19):1737-1749. doi:10.1056/nejmoa2102953.",
+      "after": "Inker Lesley A., Eneanya Nwamaka D., Coresh Josef, Tighiouart Hocine, Wang Dan, Sang Yingying, et al. New Creatinine- and Cystatin C–Based Equations to Estimate GFR without Race. N Engl J Med. 2021;385(19):1737-1749. doi:10.1056/nejmoa2102953.",
+      "source": "Editorial punctuation check"
+    },
+    {
+      "location": "Reference punctuation",
+      "before": "Moons Karel G M, Kengne Andre Pascal, Woodward Mark, Royston Patrick, Vergouwe Yvonne, Altman Douglas G, et al.. Risk prediction models: I. Development, internal validation, and assessing the incremental value of a new (bio)marker. Heart. 2012;98(9):683-690. doi:10.1136/heartjnl-2011-301246.",
+      "after": "Moons Karel G M, Kengne Andre Pascal, Woodward Mark, Royston Patrick, Vergouwe Yvonne, Altman Douglas G, et al. Risk prediction models: I. Development, internal validation, and assessing the incremental value of a new (bio)marker. Heart. 2012;98(9):683-690. doi:10.1136/heartjnl-2011-301246.",
+      "source": "Editorial punctuation check"
+    },
+    {
+      "location": "Reference punctuation",
+      "before": "Xia Xue, Chen Shuohua, Tian Xue, Xu Qin, Zhang Yijun, Zhang Xiaoli, et al.. Roles of general and central adiposity in cardiometabolic multimorbidity: revisiting the obesity paradox using a multistate model. Obesity. 2024;32(4):810-821. doi:10.1002/oby.23980.",
+      "after": "Xia Xue, Chen Shuohua, Tian Xue, Xu Qin, Zhang Yijun, Zhang Xiaoli, et al. Roles of general and central adiposity in cardiometabolic multimorbidity: revisiting the obesity paradox using a multistate model. Obesity. 2024;32(4):810-821. doi:10.1002/oby.23980.",
+      "source": "Editorial punctuation check"
+    },
+    {
+      "location": "Reference punctuation",
+      "before": "Yuan Lei, Zhao Zhe, Peng Hongxiang, Zong Wen, Zhu Juanfang, Qu Huilong, et al.. Associations between the C-reactive protein-triglyceride glucose index and the incidence and progression trajectory of cardiometabolic multimorbidity: a multi-state model study. Cardiovasc Diabetol. 2026;25(1):125. doi:10.1186/s12933-026-03174-4.",
+      "after": "Yuan Lei, Zhao Zhe, Peng Hongxiang, Zong Wen, Zhu Juanfang, Qu Huilong, et al. Associations between the C-reactive protein-triglyceride glucose index and the incidence and progression trajectory of cardiometabolic multimorbidity: a multi-state model study. Cardiovasc Diabetol. 2026;25(1):125. doi:10.1186/s12933-026-03174-4.",
+      "source": "Editorial punctuation check"
+    },
+    {
+      "location": "Reference punctuation",
+      "before": "Wan Bingen, Wang Silin, Hu Sheng, Han Weiqing, Qiu Shengyu, Zhu Lingxiao, et al.. The comprehensive effects of high-sensitivity C-reactive protein and triglyceride glucose index on cardiometabolic multimorbidity. Front. Endocrinol.. 2025;16:1511319. doi:10.3389/fendo.2025.1511319.",
+      "after": "Wan Bingen, Wang Silin, Hu Sheng, Han Weiqing, Qiu Shengyu, Zhu Lingxiao, et al. The comprehensive effects of high-sensitivity C-reactive protein and triglyceride glucose index on cardiometabolic multimorbidity. Front. Endocrinol. 2025;16:1511319. doi:10.3389/fendo.2025.1511319.",
+      "source": "Editorial punctuation check"
+    },
+    {
+      "location": "Reference punctuation",
+      "before": "Jin Tonglong, Tang Xiaogang, Han Yang, Fan Haiqing, Qin Qi, Jiang Hui, et al.. Relationship between nine triglyceride-glucose-related indices and cardiometabolic multimorbidity incidence in patients with cardiovascular-kidney-metabolic syndrome stage 0–3: a nationwide prospective cohort study. Cardiovasc Diabetol. 2026;25(1):36. doi:10.1186/s12933-026-03077-4.",
+      "after": "Jin Tonglong, Tang Xiaogang, Han Yang, Fan Haiqing, Qin Qi, Jiang Hui, et al. Relationship between nine triglyceride-glucose-related indices and cardiometabolic multimorbidity incidence in patients with cardiovascular-kidney-metabolic syndrome stage 0–3: a nationwide prospective cohort study. Cardiovasc Diabetol. 2026;25(1):36. doi:10.1186/s12933-026-03077-4.",
+      "source": "Editorial punctuation check"
+    },
+    {
+      "location": "Reference punctuation",
+      "before": "Zheng Wenling, Man Ziyue, Ren Yanping, Li Yu, Zhu Xiaohong, Wang Lan, et al.. Association of the triglyceride glucose-Chinese visceral adiposity index with incident cardiometabolic multimorbidity in middle-aged and older adults: a nationwide prospective cohort study. Cardiovasc Diabetol. 2026;25(1):76. doi:10.1186/s12933-026-03091-6.",
+      "after": "Zheng Wenling, Man Ziyue, Ren Yanping, Li Yu, Zhu Xiaohong, Wang Lan, et al. Association of the triglyceride glucose-Chinese visceral adiposity index with incident cardiometabolic multimorbidity in middle-aged and older adults: a nationwide prospective cohort study. Cardiovasc Diabetol. 2026;25(1):76. doi:10.1186/s12933-026-03091-6.",
+      "source": "Editorial punctuation check"
+    },
+    {
+      "location": "Reference punctuation",
+      "before": "Chen Sida, Marshall Tom, Jackson Christopher, Cooper Jennifer, Crowe Francesca, Nirantharakumar Krish, et al.. Sociodemographic characteristics and longitudinal progression of multimorbidity: A multistate modelling analysis of a large primary care records dataset in England. PLoS Med. 2023;20(11):e1004310. doi:10.1371/journal.pmed.1004310.",
+      "after": "Chen Sida, Marshall Tom, Jackson Christopher, Cooper Jennifer, Crowe Francesca, Nirantharakumar Krish, et al. Sociodemographic characteristics and longitudinal progression of multimorbidity: A multistate modelling analysis of a large primary care records dataset in England. PLoS Med. 2023;20(11):e1004310. doi:10.1371/journal.pmed.1004310.",
+      "source": "Editorial punctuation check"
+    },
+    {
+      "location": "Reference punctuation",
+      "before": "Zhang Rui Hang, Wang Jiao, Wang Ying, Li Rui Qiang, Lu Ting Yu, Zhou Bai Jing, et al.. Frailty and transitions across cardiometabolic disease states: evidence from multistate models in a 16-year Chinese cohort. npj Aging. 2025;12(1):4. doi:10.1038/s41514-025-00301-5.",
+      "after": "Zhang Rui Hang, Wang Jiao, Wang Ying, Li Rui Qiang, Lu Ting Yu, Zhou Bai Jing, et al. Frailty and transitions across cardiometabolic disease states: evidence from multistate models in a 16-year Chinese cohort. npj Aging. 2025;12(1):4. doi:10.1038/s41514-025-00301-5.",
+      "source": "Editorial punctuation check"
+    },
+    {
+      "location": "Reference punctuation",
+      "before": "Shi Yunxin, Wu Hongxian, Pan Lulu, Liu Yahang, Huang Chen, Yu Yongfu, et al.. Association of accelerated phenotypic aging, lifestyle and genetic risk with progression of cardiometabolic multimorbidity: a multi-state model analysis. GeroScience. 2025;48(3):4395-4407. doi:10.1007/s11357-025-01895-0.",
+      "after": "Shi Yunxin, Wu Hongxian, Pan Lulu, Liu Yahang, Huang Chen, Yu Yongfu, et al. Association of accelerated phenotypic aging, lifestyle and genetic risk with progression of cardiometabolic multimorbidity: a multi-state model analysis. GeroScience. 2025;48(3):4395-4407. doi:10.1007/s11357-025-01895-0.",
+      "source": "Editorial punctuation check"
+    }
+  ]
+}

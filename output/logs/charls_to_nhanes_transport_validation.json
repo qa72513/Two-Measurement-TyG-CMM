@@ -1,0 +1,33 @@
+{
+  "train_n": 8256,
+  "train_events": 782,
+  "external_n": 10325,
+  "external_events": 1379,
+  "train_cohort": "CHARLS 2011 fasting TyG-valid participants; current CMM",
+  "external_cohort": "NHANES five cycles; current CMM",
+  "complete_case_shared_features": [
+    "age",
+    "sex",
+    "education_years",
+    "married_partnered",
+    "bmi",
+    "smoking_code",
+    "sbp",
+    "dbp",
+    "hba1c",
+    "hdl_mg_dl",
+    "ldl_mg_dl",
+    "egfr_ckd_epi_2021",
+    "log_bun",
+    "uric_acid_mg_dl",
+    "log_wbc",
+    "log_platelets",
+    "hemoglobin_g_dl",
+    "fpg",
+    "tyg"
+  ],
+  "nhanes_refit": false,
+  "recalibration": "Five-fold PSU-cluster cross-fitted logistic recalibration, reported separately",
+  "bootstrap_replicates": 1000,
+  "interpretation": "Cross-sectional transport only; not longitudinal external validation"
+}

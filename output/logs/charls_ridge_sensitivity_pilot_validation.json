@@ -1,0 +1,23 @@
+{
+  "n": 2423,
+  "events": 237,
+  "models": [
+    "core_fpg",
+    "enriched_fpg",
+    "enriched_fpg_tyg_mean"
+  ],
+  "C_values": [
+    0.1,
+    1.0
+  ],
+  "cv_repeats": 1,
+  "cv_folds": 2,
+  "imputations_per_fold": 1,
+  "edf_imputations": 1,
+  "all_oof_finite": true,
+  "all_missingness_resolved": true,
+  "cv_nonconverged": 0,
+  "edf_nonconverged": 0,
+  "role": "Reduced-repeat sensitivity analysis; frozen primary remains C=1 with 20 × 10-fold CV",
+  "runtime_seconds": 5.609280347824097
+}

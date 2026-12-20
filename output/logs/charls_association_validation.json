@@ -1,0 +1,371 @@
+{
+  "imputations_per_model": 20,
+  "mixed_rcs_knots": [
+    8.014099199999999,
+    8.55471,
+    9.351364
+  ],
+  "baseline_rcs_knots": [
+    7.8938927,
+    8.5134805,
+    9.364466
+  ],
+  "models": {
+    "mixed": [
+      {
+        "label": "TyG_2011_per_SD",
+        "model": "M2_demographic_region_state",
+        "n": 4095,
+        "events": 837,
+        "all_converged": true
+      },
+      {
+        "label": "TyG_2015_per_SD",
+        "model": "M2_demographic_region_state",
+        "n": 4095,
+        "events": 837,
+        "all_converged": true
+      },
+      {
+        "label": "TyG_mean_per_SD",
+        "model": "M2_demographic_region_state",
+        "n": 4095,
+        "events": 837,
+        "all_converged": true
+      },
+      {
+        "label": "FPG_2015_per_SD",
+        "model": "M2_demographic_region_state",
+        "n": 4095,
+        "events": 837,
+        "all_converged": true
+      },
+      {
+        "label": "log_CRP_per_SD",
+        "model": "M2_demographic_region_state",
+        "n": 4095,
+        "events": 837,
+        "all_converged": true
+      },
+      {
+        "label": "TyG_change_per_SD_adjusted_for_2011",
+        "model": "M2_demographic_region_state",
+        "n": 4095,
+        "events": 837,
+        "all_converged": true
+      },
+      {
+        "label": "TyG_joint_trajectory",
+        "model": "M2_demographic_region_state",
+        "n": 4095,
+        "events": 837,
+        "all_converged": true
+      },
+      {
+        "label": "TyG_mean_RCS_3knots",
+        "model": "M2_demographic_region_state",
+        "n": 4095,
+        "events": 837,
+        "all_converged": true
+      },
+      {
+        "label": "TyG_2011_per_SD",
+        "model": "M3_plus_lifestyle_anthropometry",
+        "n": 4095,
+        "events": 837,
+        "all_converged": true
+      },
+      {
+        "label": "TyG_2015_per_SD",
+        "model": "M3_plus_lifestyle_anthropometry",
+        "n": 4095,
+        "events": 837,
+        "all_converged": true
+      },
+      {
+        "label": "TyG_mean_per_SD",
+        "model": "M3_plus_lifestyle_anthropometry",
+        "n": 4095,
+        "events": 837,
+        "all_converged": true
+      },
+      {
+        "label": "FPG_2015_per_SD",
+        "model": "M3_plus_lifestyle_anthropometry",
+        "n": 4095,
+        "events": 837,
+        "all_converged": true
+      },
+      {
+        "label": "log_CRP_per_SD",
+        "model": "M3_plus_lifestyle_anthropometry",
+        "n": 4095,
+        "events": 837,
+        "all_converged": true
+      },
+      {
+        "label": "TyG_change_per_SD_adjusted_for_2011",
+        "model": "M3_plus_lifestyle_anthropometry",
+        "n": 4095,
+        "events": 837,
+        "all_converged": true
+      },
+      {
+        "label": "TyG_joint_trajectory",
+        "model": "M3_plus_lifestyle_anthropometry",
+        "n": 4095,
+        "events": 837,
+        "all_converged": true
+      },
+      {
+        "label": "TyG_mean_RCS_3knots",
+        "model": "M3_plus_lifestyle_anthropometry",
+        "n": 4095,
+        "events": 837,
+        "all_converged": true
+      },
+      {
+        "label": "TyG_mean_exclude_cancer",
+        "model": "sensitivity",
+        "n": 4059,
+        "events": 828,
+        "all_converged": true
+      },
+      {
+        "label": "TyG_mean_exclude_first_interval_events",
+        "model": "sensitivity",
+        "n": 3573,
+        "events": 315,
+        "all_converged": true
+      },
+      {
+        "label": "TyG_mean_winsorized_1_99",
+        "model": "sensitivity",
+        "n": 4095,
+        "events": 837,
+        "all_converged": true
+      },
+      {
+        "label": "TyG_mean_blood_weighted",
+        "model": "sensitivity",
+        "n": 4062,
+        "events": 829,
+        "all_converged": true
+      }
+    ],
+    "baseline": [
+      {
+        "label": "cmm_event_2015_TyG_2011_per_SD",
+        "model": "M2_demographic_region",
+        "n": 5726,
+        "events": 233,
+        "all_converged": true
+      },
+      {
+        "label": "cmm_event_2015_log_TG_2011_per_SD",
+        "model": "M2_demographic_region",
+        "n": 5726,
+        "events": 233,
+        "all_converged": true
+      },
+      {
+        "label": "cmm_event_2015_log_FPG_2011_per_SD",
+        "model": "M2_demographic_region",
+        "n": 5726,
+        "events": 233,
+        "all_converged": true
+      },
+      {
+        "label": "cmm_event_2015_log_CRP_2011_per_SD",
+        "model": "M2_demographic_region",
+        "n": 5726,
+        "events": 233,
+        "all_converged": true
+      },
+      {
+        "label": "cmm_event_2015_TyG_RCS_3knots",
+        "model": "M2_demographic_region",
+        "n": 5726,
+        "events": 233,
+        "all_converged": true
+      },
+      {
+        "label": "cmm_event_2015_TyG_2011_per_SD",
+        "model": "M3_plus_lifestyle_anthropometry",
+        "n": 5726,
+        "events": 233,
+        "all_converged": true
+      },
+      {
+        "label": "cmm_event_2015_log_TG_2011_per_SD",
+        "model": "M3_plus_lifestyle_anthropometry",
+        "n": 5726,
+        "events": 233,
+        "all_converged": true
+      },
+      {
+        "label": "cmm_event_2015_log_FPG_2011_per_SD",
+        "model": "M3_plus_lifestyle_anthropometry",
+        "n": 5726,
+        "events": 233,
+        "all_converged": true
+      },
+      {
+        "label": "cmm_event_2015_log_CRP_2011_per_SD",
+        "model": "M3_plus_lifestyle_anthropometry",
+        "n": 5726,
+        "events": 233,
+        "all_converged": true
+      },
+      {
+        "label": "cmm_event_2015_TyG_RCS_3knots",
+        "model": "M3_plus_lifestyle_anthropometry",
+        "n": 5726,
+        "events": 233,
+        "all_converged": true
+      },
+      {
+        "label": "cmm_event_2018_TyG_2011_per_SD",
+        "model": "M2_demographic_region",
+        "n": 5441,
+        "events": 642,
+        "all_converged": true
+      },
+      {
+        "label": "cmm_event_2018_log_TG_2011_per_SD",
+        "model": "M2_demographic_region",
+        "n": 5441,
+        "events": 642,
+        "all_converged": true
+      },
+      {
+        "label": "cmm_event_2018_log_FPG_2011_per_SD",
+        "model": "M2_demographic_region",
+        "n": 5441,
+        "events": 642,
+        "all_converged": true
+      },
+      {
+        "label": "cmm_event_2018_log_CRP_2011_per_SD",
+        "model": "M2_demographic_region",
+        "n": 5441,
+        "events": 642,
+        "all_converged": true
+      },
+      {
+        "label": "cmm_event_2018_TyG_RCS_3knots",
+        "model": "M2_demographic_region",
+        "n": 5441,
+        "events": 642,
+        "all_converged": true
+      },
+      {
+        "label": "cmm_event_2018_TyG_2011_per_SD",
+        "model": "M3_plus_lifestyle_anthropometry",
+        "n": 5441,
+        "events": 642,
+        "all_converged": true
+      },
+      {
+        "label": "cmm_event_2018_log_TG_2011_per_SD",
+        "model": "M3_plus_lifestyle_anthropometry",
+        "n": 5441,
+        "events": 642,
+        "all_converged": true
+      },
+      {
+        "label": "cmm_event_2018_log_FPG_2011_per_SD",
+        "model": "M3_plus_lifestyle_anthropometry",
+        "n": 5441,
+        "events": 642,
+        "all_converged": true
+      },
+      {
+        "label": "cmm_event_2018_log_CRP_2011_per_SD",
+        "model": "M3_plus_lifestyle_anthropometry",
+        "n": 5441,
+        "events": 642,
+        "all_converged": true
+      },
+      {
+        "label": "cmm_event_2018_TyG_RCS_3knots",
+        "model": "M3_plus_lifestyle_anthropometry",
+        "n": 5441,
+        "events": 642,
+        "all_converged": true
+      },
+      {
+        "label": "cmm_event_2020_TyG_2011_per_SD",
+        "model": "M2_demographic_region",
+        "n": 5379,
+        "events": 934,
+        "all_converged": true
+      },
+      {
+        "label": "cmm_event_2020_log_TG_2011_per_SD",
+        "model": "M2_demographic_region",
+        "n": 5379,
+        "events": 934,
+        "all_converged": true
+      },
+      {
+        "label": "cmm_event_2020_log_FPG_2011_per_SD",
+        "model": "M2_demographic_region",
+        "n": 5379,
+        "events": 934,
+        "all_converged": true
+      },
+      {
+        "label": "cmm_event_2020_log_CRP_2011_per_SD",
+        "model": "M2_demographic_region",
+        "n": 5379,
+        "events": 934,
+        "all_converged": true
+      },
+      {
+        "label": "cmm_event_2020_TyG_RCS_3knots",
+        "model": "M2_demographic_region",
+        "n": 5379,
+        "events": 934,
+        "all_converged": true
+      },
+      {
+        "label": "cmm_event_2020_TyG_2011_per_SD",
+        "model": "M3_plus_lifestyle_anthropometry",
+        "n": 5379,
+        "events": 934,
+        "all_converged": true
+      },
+      {
+        "label": "cmm_event_2020_log_TG_2011_per_SD",
+        "model": "M3_plus_lifestyle_anthropometry",
+        "n": 5379,
+        "events": 934,
+        "all_converged": true
+      },
+      {
+        "label": "cmm_event_2020_log_FPG_2011_per_SD",
+        "model": "M3_plus_lifestyle_anthropometry",
+        "n": 5379,
+        "events": 934,
+        "all_converged": true
+      },
+      {
+        "label": "cmm_event_2020_log_CRP_2011_per_SD",
+        "model": "M3_plus_lifestyle_anthropometry",
+        "n": 5379,
+        "events": 934,
+        "all_converged": true
+      },
+      {
+        "label": "cmm_event_2020_TyG_RCS_3knots",
+        "model": "M3_plus_lifestyle_anthropometry",
+        "n": 5379,
+        "events": 934,
+        "all_converged": true
+      }
+    ]
+  },
+  "all_converged": true,
+  "estimand": "Adjusted odds ratios at observed wave horizons; not hazard ratios or subdistribution hazard ratios"
+}
